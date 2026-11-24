@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>we'r club — Tu club, en orden. Y en el bolsillo.</title>
-  <meta name="description" content="Material, socios, cuotas y avisos en una sola app. Sin grupos de chat infinitos ni hojas de cálculo perdidas.">
+  <title>we'r club — La app para tu club: socios, cuotas, material y salidas</title>
+  <meta name="description" content="La app para clubs de montaña, deportivos, peñas y asociaciones vecinales: socios, cuotas, material, salidas y avisos en un solo sitio. Prueba gratis 30 días.">
 <!-- partial:head -->
   <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
@@ -34,13 +34,57 @@
     <a href="/" class="nav__logo" aria-label="we'r club, ir al inicio"></a>
     <nav class="nav__menu" id="nav-menu" aria-label="Principal">
       <ul class="nav__links">
-        <li><a href="/producto/">Producto</a></li>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li class="nav__item" data-section="/para-clubs/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-clubs">
+            Para tu club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-clubs">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/para-clubs/montana/"><b>Montaña y naturaleza</b><span>EPI con caducidad, niveles y coche compartido</span></a></li>
+              <li><a class="nav__drop-link" href="/para-clubs/#deportivo"><b>Deportivo</b><span>Entrenos recurrentes y cuotas por temporada</span></a></li>
+              <li><a class="nav__drop-link" href="/para-clubs/#pena-cultural"><b>Peña y cultural</b><span>Eventos puntuales y cuota por acto</span></a></li>
+              <li><a class="nav__drop-link" href="/para-clubs/#vecinal"><b>Vecinal</b><span>Convocatorias y canal oficial de la junta</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/para-clubs/">Ver todos los tipos de club →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/producto/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-func">
+            Funcionalidades
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--wide" id="drop-func">
+            <div class="nav__drop-group">
+              <p class="nav__drop-title">Gestiona el club</p>
+              <ul class="nav__drop-list">
+                <li><a class="nav__drop-link" href="/producto/#socios"><b>Socios y cuotas</b><span>Altas, categorías y cobros</span></a></li>
+                <li><a class="nav__drop-link" href="/producto/#material"><b>Material</b><span>Préstamos con QR y caducidad de EPI</span></a></li>
+              </ul>
+            </div>
+            <div class="nav__drop-group">
+              <p class="nav__drop-title">Organiza la actividad</p>
+              <ul class="nav__drop-list">
+                <li><a class="nav__drop-link" href="/producto/#actividades"><b>Actividades</b><span>Inscripción, coches y asistencia</span></a></li>
+                <li><a class="nav__drop-link" href="/producto/#escuela"><b>Escuela</b><span>Cursos con plazas y certificados</span></a></li>
+              </ul>
+            </div>
+            <div class="nav__drop-group">
+              <p class="nav__drop-title">Comunica y vende</p>
+              <ul class="nav__drop-list">
+                <li><a class="nav__drop-link" href="/producto/#comunidad"><b>Comunidad</b><span>Tablón oficial y chats por actividad</span></a></li>
+                <li><a class="nav__drop-link" href="/producto/#merchandising"><b>Merchandising</b><span>La tienda del club, sin comisiones</span></a></li>
+              </ul>
+            </div>
+            <a class="nav__drop-all" href="/producto/">Ver todas las funcionalidades →</a>
+          </div>
+        </li>
         <li><a href="/precios/">Precios</a></li>
         <li><a href="/contacto/">Contacto</a></li>
       </ul>
       <div class="nav__actions">
         <a href="/entrar/" class="nav__login">Entrar</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
         <a href="/alta/" class="btn btn--primary">Prueba gratis</a>
       </div>
     </nav>
@@ -53,15 +97,21 @@
 
 <main id="contenido">
 
+<!-- HERO: para quién + promesa + dos caminos (probar o pedir demo) -->
 <section class="hero">
   <div class="container hero__grid">
     <div>
-      <h1 class="hero__title">Tu <em>club</em>, en orden.<br>Y en el bolsillo.</h1>
-      <p class="hero__lead">Gestiona todo tu club desde una sola app. Saca la información importante de los chats infinitos y mejora la experiencia de tus socios.</p>
+      <span class="chip">Tu club, en orden. Y en el bolsillo.</span>
+      <h1 class="hero__title">
+        <span class="sr-only">La app para tu club de montaña, club deportivo, peña o asociación vecinal.</span>
+        <span aria-hidden="true">La app para tu<br><span class="rotator" data-words="club de montaña|club deportivo|peña|asociación vecinal"><em>club de montaña</em></span></span>
+      </h1>
+      <p class="hero__lead">Socios, cuotas, material, salidas y avisos en una sola app. Saca la información importante de los chats infinitos y mejora la experiencia de tus socios.</p>
       <div class="hero__ctas">
         <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
-        <a href="#modulos" class="btn btn--link">Ver qué incluye</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--outline">Pide una demo</a>
       </div>
+      <p class="hero__note">Sin tarjeta. Importa tu Excel de socios y empieza en cinco minutos.</p>
     </div>
 
     <div class="phone" aria-hidden="true">
@@ -95,8 +145,8 @@
           <div class="phone__event-title">VÍA FERRATA</div>
           <div class="phone__event-meta">Sáb 15 nov · 8:00 · 12 inscritos</div>
           <div class="phone__event-ctas">
-            <button>Reservar kit</button>
-            <button>Coche compartido</button>
+            <button tabindex="-1">Reservar kit</button>
+            <button tabindex="-1">Coche compartido</button>
           </div>
         </div>
         <div class="phone__tabs">
@@ -111,8 +161,45 @@
   </div>
 </section>
 
-<!-- EL PROBLEMA: antes / después -->
+<!-- PARA CADA TIPO DE CLUB -->
 <section class="p4c-section p4c-section--alt">
+  <div class="container">
+    <div class="p4c-section__head">
+      <span class="p4c-section__eyebrow">Para cada tipo de club</span>
+      <h2 class="p4c-section__title">De la peña de amigos a la federación.</h2>
+      <p class="p4c-section__lead">Si hay junta, cuotas y gente que se junta a hacer algo, encaja. Cada tipo de club tiene sus detalles, y la app se adapta a ellos.</p>
+    </div>
+    <div class="modules modules--4">
+      <a class="module" href="/para-clubs/montana/">
+        <span class="module__icon module__icon--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l5-9 4 6 3-5 6 8H3z"/><circle cx="17" cy="6" r="2"/></svg></span>
+        <h3 class="module__title">Montaña y naturaleza</h3>
+        <p class="module__body">Material técnico con caducidad de EPI, salidas con nivel y coche compartido.</p>
+        <span class="module__more">Ver la app para montaña →</span>
+      </a>
+      <a class="module" href="/para-clubs/#deportivo">
+        <span class="module__icon module__icon--orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></span>
+        <h3 class="module__title">Deportivo</h3>
+        <p class="module__body">Entrenos recurrentes, ranking de participación y cuotas por temporada.</p>
+        <span class="module__more">Ver cómo encaja →</span>
+      </a>
+      <a class="module" href="/para-clubs/#pena-cultural">
+        <span class="module__icon module__icon--ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/></svg></span>
+        <h3 class="module__title">Peña y cultural</h3>
+        <p class="module__body">Eventos puntuales, cuota por acto, tablón oficial y buzón del socio.</p>
+        <span class="module__more">Ver cómo encaja →</span>
+      </a>
+      <a class="module" href="/para-clubs/#vecinal">
+        <span class="module__icon module__icon--cobalt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M9 20v-5h6v5"/></svg></span>
+        <h3 class="module__title">Vecinal</h3>
+        <p class="module__body">Convocatorias, firma oficial de la junta y confirmación de lectura.</p>
+        <span class="module__more">Ver cómo encaja →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- EL PROBLEMA: antes / después -->
+<section class="p4c-section">
   <div class="container">
     <div class="p4c-section__head">
       <span class="p4c-section__eyebrow">El cambio</span>
@@ -152,19 +239,46 @@
   </div>
 </section>
 
+<!-- CUOTAS: el dolor nº 1 de la tesorería -->
+<section class="feat feat--teal feat--alt">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Socios y cuotas</span>
+      <h2 class="feat__title">Cuotas al día, sin perseguir a nadie.</h2>
+      <p class="feat__lead">La tesorería emite las cuotas de toda la temporada de una vez. Cada socio recibe su enlace de pago y la junta ve en tiempo real quién está al día y quién no.</p>
+      <ul class="feat__list">
+        <li>Cuotas anuales, trimestrales o puntuales con enlace de pago.</li>
+        <li>Pagos y pendientes en una sola pantalla, con justificante.</li>
+        <li>Conciliación con el banco y exportación a contabilidad.</li>
+        <li>Categorías de socio: adulto, juvenil, familiar, honor y baja temporal.</li>
+      </ul>
+      <p><a href="/producto/#socios" class="btn btn--link">Ver Socios y cuotas</a></p>
+    </div>
+    <div class="feat__visual">
+      <div class="tesor" aria-label="Ejemplo de la pantalla de tesorería">
+        <p class="tesor__title">Cuotas 2026 <span>TEMPORADA</span></p>
+        <div class="tesor__row"><span class="tesor__avatar">AG</span><span class="tesor__name">Ana García</span><span class="tesor__amount">45 €</span><span class="tesor__state tesor__state--ok">Pagada</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">MR</span><span class="tesor__name">Marcos Ríos</span><span class="tesor__amount">25 €</span><span class="tesor__state tesor__state--ok">Pagada</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">LC</span><span class="tesor__name">Lucía Campos</span><span class="tesor__amount">45 €</span><span class="tesor__state tesor__state--pend">Pendiente</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">JV</span><span class="tesor__name">Jorge Valle</span><span class="tesor__amount">45 €</span><span class="tesor__state tesor__state--ok">Pagada</span></div>
+        <div class="tesor__foot"><span>Cobrado esta temporada</span><b>1 080 €</b></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<!-- PRODUCTO: los módulos de un vistazo -->
+<!-- TODO INCLUIDO: los seis módulos -->
 <section class="p4c-section" id="modulos">
   <div class="container">
     <div class="p4c-section__head">
-      <span class="p4c-section__eyebrow">Producto</span>
+      <span class="p4c-section__eyebrow">Todo incluido</span>
       <h2 class="p4c-section__title">Todo el club, en una sola app.</h2>
       <p class="p4c-section__lead">Seis piezas que encajan entre sí. Activa las que uséis y deja el resto para cuando haga falta.</p>
     </div>
     <div class="modules">
       <a class="module" href="/producto/#socios">
         <span class="module__icon module__icon--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14c2 .8 3.5 3 3.5 6"/></svg></span>
-        <h3 class="module__title">Socios</h3>
+        <h3 class="module__title">Socios y cuotas</h3>
         <p class="module__body">Altas, categorías, cuotas con enlace de pago y quién está al día.</p>
       </a>
       <a class="module" href="/producto/#material">
@@ -177,6 +291,11 @@
         <h3 class="module__title">Actividades</h3>
         <p class="module__body">Salidas con inscripción, lista de espera, coche compartido y asistencia.</p>
       </a>
+      <a class="module" href="/producto/#escuela">
+        <span class="module__icon module__icon--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>
+        <h3 class="module__title">Escuela</h3>
+        <p class="module__body">Cursos con plazas, asistencia por sesión y certificado al terminar.</p>
+      </a>
       <a class="module" href="/producto/#comunidad">
         <span class="module__icon module__icon--ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-6.4A8 8 0 1121 12z"/></svg></span>
         <h3 class="module__title">Comunidad</h3>
@@ -187,30 +306,40 @@
         <h3 class="module__title">Merchandising</h3>
         <p class="module__body">La tienda del club: encargos, tallas, stock y recogidas.</p>
       </a>
-      <a class="module" href="/producto/#escuela">
-        <span class="module__icon module__icon--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>
-        <h3 class="module__title">Escuela</h3>
-        <p class="module__body">Cursos con plazas, asistencia por sesión y certificado al terminar.</p>
-      </a>
     </div>
   </div>
 </section>
 
-<!-- PARA QUIÉN -->
-<section class="p4c-section p4c-section--alt">
-  <div class="container audience">
-    <div>
-      <span class="p4c-section__eyebrow">Para quién</span>
-      <h2 class="p4c-section__title">De la peña de amigos a la federación.</h2>
-      <p class="audience__lead">Si hay junta, cuotas y gente que se junta a hacer algo, encaja. La app pinta distinto para el socio, el monitor, la tesorería y la junta.</p>
-      <a href="/para-clubs/" class="btn btn--link">Ver cómo encaja en tu club</a>
+<!-- EL DÍA DE LA SALIDA: lo que hace el monitor desde el móvil -->
+<section class="field">
+  <div class="container">
+    <div class="p4c-section__head">
+      <span class="p4c-section__eyebrow">El día de la salida</span>
+      <h2 class="p4c-section__title">En el monte, sin listas de papel.</h2>
+      <p class="p4c-section__lead">El monitor lo lleva todo en el móvil: quién viene, en qué coche, con qué material y quién estuvo.</p>
     </div>
-    <ul class="audience__list">
-      <li><b>Montaña y naturaleza</b><span>EPI con caducidad, niveles y coche compartido.</span></li>
-      <li><b>Deportivo</b><span>Entrenos recurrentes, ranking y cuotas por temporada.</span></li>
-      <li><b>Peña y cultural</b><span>Eventos puntuales, cuota por acto y tablón oficial.</span></li>
-      <li><b>Vecinal</b><span>Convocatorias, firma oficial y confirmación de lectura.</span></li>
-    </ul>
+    <div class="field__grid">
+      <div class="field__card">
+        <span class="field__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/></svg></span>
+        <h3 class="field__title">Inscripción y lista de espera</h3>
+        <p class="field__body">Los socios se apuntan desde el móvil. Si se llena, entran en lista de espera por orden.</p>
+      </div>
+      <div class="field__card">
+        <span class="field__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></span>
+        <h3 class="field__title">Coche compartido</h3>
+        <p class="field__body">Plazas libres en cada coche y reparto automático de gastos entre los ocupantes.</p>
+      </div>
+      <div class="field__card">
+        <span class="field__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span>
+        <h3 class="field__title">Material con QR</h3>
+        <p class="field__body">Escanea el arnés o el casco y queda prestado al socio, con fecha de devolución.</p>
+      </div>
+      <div class="field__card">
+        <span class="field__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6"/><path d="M16 11l2 2 4-4"/></svg></span>
+        <h3 class="field__title">Pasa lista al terminar</h3>
+        <p class="field__body">La asistencia queda guardada y suma al historial y a los hitos de cada socio.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -260,9 +389,14 @@
 <section class="footer-cta">
   <div class="container footer-cta__row">
     <h2 class="footer-cta__title">Somos <em>club</em>.</h2>
-    <a href="/alta/" class="btn btn--primary">Empieza ahora</a>
+    <div class="footer-cta__actions">
+      <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      <a href="/alta/" class="btn btn--primary">Empieza ahora</a>
+    </div>
   </div>
 </section>
+
+<script src="/js/rotator.js" defer></script>
 
 <!-- partial:footer -->
 <footer class="site-footer">
@@ -270,35 +404,45 @@
     <div class="site-footer__brand">
       <a href="/" class="nav__logo site-footer__logo" aria-label="we'r club, ir al inicio"></a>
       <p>La app de tu club: socios, material, actividades y avisos en un solo sitio.</p>
+      <div class="site-footer__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      </div>
     </div>
-    <nav class="site-footer__col" aria-label="Producto">
-      <p class="site-footer__title">Producto</p>
+    <nav class="site-footer__col" aria-label="Funcionalidades">
+      <p class="site-footer__title">Funcionalidades</p>
       <ul>
-        <li><a href="/producto/#socios">Socios</a></li>
+        <li><a href="/producto/#socios">Socios y cuotas</a></li>
         <li><a href="/producto/#material">Material</a></li>
         <li><a href="/producto/#actividades">Actividades</a></li>
+        <li><a href="/producto/#escuela">Escuela</a></li>
         <li><a href="/producto/#comunidad">Comunidad</a></li>
         <li><a href="/producto/#merchandising">Merchandising</a></li>
-        <li><a href="/producto/#escuela">Escuela</a></li>
       </ul>
     </nav>
-    <nav class="site-footer__col" aria-label="Clubs">
-      <p class="site-footer__title">Clubs</p>
+    <nav class="site-footer__col" aria-label="Para tu club">
+      <p class="site-footer__title">Para tu club</p>
       <ul>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li><a href="/para-clubs/montana/">Montaña y naturaleza</a></li>
+        <li><a href="/para-clubs/#deportivo">Deportivo</a></li>
+        <li><a href="/para-clubs/#pena-cultural">Peña y cultural</a></li>
+        <li><a href="/para-clubs/#vecinal">Vecinal</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="we'r club">
+      <p class="site-footer__title">we'r club</p>
+      <ul>
         <li><a href="/precios/">Precios</a></li>
         <li><a href="/alta/">Crear un club</a></li>
         <li><a href="/entrar/">Entrar</a></li>
-      </ul>
-    </nav>
-    <nav class="site-footer__col" aria-label="Ayuda y legal">
-      <p class="site-footer__title">Ayuda</p>
-      <ul>
         <li><a href="/contacto/">Contacto</a></li>
-        <li><a href="/legal/privacidad/">Privacidad</a></li>
-        <li><a href="/legal/condiciones/">Condiciones</a></li>
       </ul>
     </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>© 2026 we'r club</span>
+    <a href="/legal/privacidad/">Privacidad</a>
+    <a href="/legal/condiciones/">Condiciones</a>
   </div>
 </footer>
 <script src="/js/nav.js" defer></script>

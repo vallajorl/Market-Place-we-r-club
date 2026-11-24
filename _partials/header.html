@@ -4,13 +4,57 @@
     <a href="/" class="nav__logo" aria-label="we'r club, ir al inicio"></a>
     <nav class="nav__menu" id="nav-menu" aria-label="Principal">
       <ul class="nav__links">
-        <li><a href="/producto/">Producto</a></li>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li class="nav__item" data-section="/para-clubs/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-clubs">
+            Para tu club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-clubs">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/para-clubs/montana/"><b>Montaña y naturaleza</b><span>EPI con caducidad, niveles y coche compartido</span></a></li>
+              <li><a class="nav__drop-link" href="/para-clubs/#deportivo"><b>Deportivo</b><span>Entrenos recurrentes y cuotas por temporada</span></a></li>
+              <li><a class="nav__drop-link" href="/para-clubs/#pena-cultural"><b>Peña y cultural</b><span>Eventos puntuales y cuota por acto</span></a></li>
+              <li><a class="nav__drop-link" href="/para-clubs/#vecinal"><b>Vecinal</b><span>Convocatorias y canal oficial de la junta</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/para-clubs/">Ver todos los tipos de club →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/producto/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-func">
+            Funcionalidades
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--wide" id="drop-func">
+            <div class="nav__drop-group">
+              <p class="nav__drop-title">Gestiona el club</p>
+              <ul class="nav__drop-list">
+                <li><a class="nav__drop-link" href="/producto/#socios"><b>Socios y cuotas</b><span>Altas, categorías y cobros</span></a></li>
+                <li><a class="nav__drop-link" href="/producto/#material"><b>Material</b><span>Préstamos con QR y caducidad de EPI</span></a></li>
+              </ul>
+            </div>
+            <div class="nav__drop-group">
+              <p class="nav__drop-title">Organiza la actividad</p>
+              <ul class="nav__drop-list">
+                <li><a class="nav__drop-link" href="/producto/#actividades"><b>Actividades</b><span>Inscripción, coches y asistencia</span></a></li>
+                <li><a class="nav__drop-link" href="/producto/#escuela"><b>Escuela</b><span>Cursos con plazas y certificados</span></a></li>
+              </ul>
+            </div>
+            <div class="nav__drop-group">
+              <p class="nav__drop-title">Comunica y vende</p>
+              <ul class="nav__drop-list">
+                <li><a class="nav__drop-link" href="/producto/#comunidad"><b>Comunidad</b><span>Tablón oficial y chats por actividad</span></a></li>
+                <li><a class="nav__drop-link" href="/producto/#merchandising"><b>Merchandising</b><span>La tienda del club, sin comisiones</span></a></li>
+              </ul>
+            </div>
+            <a class="nav__drop-all" href="/producto/">Ver todas las funcionalidades →</a>
+          </div>
+        </li>
         <li><a href="/precios/">Precios</a></li>
         <li><a href="/contacto/">Contacto</a></li>
       </ul>
       <div class="nav__actions">
         <a href="/entrar/" class="nav__login">Entrar</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
         <a href="/alta/" class="btn btn--primary">Prueba gratis</a>
       </div>
     </nav>
