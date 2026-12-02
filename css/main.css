@@ -2319,3 +2319,45 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 @media (max-width: 560px) {
   .field__grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Capturas reales de la app ---------- */
+.shot-phone {
+  width: 290px;
+  max-width: 100%;
+  margin: 0;
+  background: #111;
+  border-radius: 42px;
+  padding: 10px;
+  box-shadow: var(--shadow-mockup);
+}
+.shot-phone img { display: block; width: 100%; height: auto; border-radius: 32px; }
+.shot-pair { display: flex; gap: var(--s-5); align-items: flex-start; justify-content: center; }
+.shot-pair .shot-phone { width: 250px; }
+.shot-pair .shot-phone + .shot-phone { margin-top: var(--s-8); }
+.shot-browser {
+  width: 100%;
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-mockup);
+  overflow: hidden;
+}
+.shot-browser::before {
+  content: "";
+  display: block;
+  height: 26px;
+  background:
+    radial-gradient(circle, #FF5F57 4px, transparent 5px) 14px 50% / 14px 14px no-repeat,
+    radial-gradient(circle, #FEBC2E 4px, transparent 5px) 32px 50% / 14px 14px no-repeat,
+    radial-gradient(circle, #28C840 4px, transparent 5px) 50px 50% / 14px 14px no-repeat,
+    #ECEEF2;
+  border-bottom: 1px solid var(--c-line);
+}
+.shot-browser img { display: block; width: 100%; height: auto; }
+.feat__visual--wide, .vert-hero__visual--wide { justify-self: stretch; display: block; }
+@media (max-width: 560px) {
+  .shot-pair .shot-phone { width: 46%; }
+  .shot-pair .shot-phone + .shot-phone { margin-top: var(--s-6); }
+}
+.hero__grid > .shot-phone { justify-self: center; }

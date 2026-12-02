@@ -18,6 +18,7 @@ HTML + CSS + JS estático, sin build. Solo para clubs de montaña. Se sirve en l
 - `_partials/` + `tools/partials.mjs` — cabecera, pie y head compartidos
 - `docs/arquitectura.md` — mapa del sitio y estructura de cada página
 - `assets/` — logos SVG, favicons y OG image
+- `assets/app/` — capturas reales de la app (modo pruebas, datos inventados); se rehacen con `tools/capturas-app.cjs`
 - `css/` — tokens y main
 - `js/` — nav, alta, entrar
 

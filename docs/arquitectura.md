@@ -79,7 +79,7 @@ Canales + formulario. Con `?motivo=demo` se elige "Quiero una demo", el título 
 - **Nombres de los planes** (Peña, Club, Federación): se mantienen; valorar si encajan con un público solo de montaña.
 - **Mensaje de precios y beta**: precio real o "gratis durante la beta"; facturación mensual o anual.
 - **Prueba social**: cifras y testimonios cuando haya clubs piloto.
-- **Mockups**: el de la home (estilo web) y los de las páginas (estilo app) no se parecen.
+- **Capturas de la app**: son reales (`assets/app/`), sacadas del modo pruebas con datos inventados. Se rehacen con `tools/capturas-app.cjs` cuando cambie la app.
 
 ## Aplazado hasta preparar la publicación
 Legales (titular, aviso legal, cookies), conexión de formularios al backend, SEO (OG por página, canonical, sitemap, robots, 404), cabeceras de seguridad, analítica y fuentes alojadas en el propio dominio. Detalle en `reviews/audit-plan-full.md`.
