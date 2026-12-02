@@ -2,13 +2,14 @@
 
 Sitio comercial de **we'r club** — `werclub.com`.
 
-HTML + CSS + JS estático, sin build. Se sirve en local con el `serve.pl` de este workspace.
+HTML + CSS + JS estático, sin build. Solo para clubs de montaña. Se sirve en local con `serve.ps1`.
 
 ## Estructura
 
 - `index.html` — home
-- `producto/` — página de producto (6 secciones: socios, material, actividades, comunidad, merchandising, escuela)
-- `para-clubs/` — tipos de club, roles y comparativa antes/después
+- `socio/` — Para el socio: avisos, notificaciones, material, actividades, merchandising, carpeta, recibos, carnet, hitos y perfil
+- `club/` — Para el club: ajustes, personalización, roles, socios, material, actividades, merchandising, Escuela, comunicación, estadísticas y contabilidad
+- `_redirects` — redirecciones 301 de las URL antiguas (`/producto/`, `/para-clubs/`)
 - `precios/` — 3 planes + tabla comparativa + FAQ
 - `alta/` — alta self-service con enlace mágico al email
 - `entrar/` — login mágico

@@ -2161,11 +2161,16 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 /* Puente invisible para que el ratón no "caiga" en el hueco al bajar */
 .nav__drop::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
 .nav__drop.is-open { display: block; }
-.nav__drop--wide { min-width: 700px; grid-template-columns: repeat(3, 1fr); gap: var(--s-2); }
-.nav__drop--wide.is-open { display: grid; }
+/* Desplegable con la lista en dos columnas (Para el socio / Para el club) */
+.nav__drop--cols { min-width: 600px; }
+.nav__drop--cols .nav__drop-list { columns: 2; column-gap: var(--s-2); }
+.nav__drop--cols .nav__drop-list li { break-inside: avoid; }
 @media (hover: hover) and (min-width: 901px) {
   .nav__item:hover > .nav__drop { display: block; }
-  .nav__item:hover > .nav__drop--wide { display: grid; }
+}
+/* En escritorio estrecho, el segundo desplegable se desplaza para no salirse por la derecha */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav__item + .nav__item > .nav__drop--cols { left: -200px; }
 }
 
 .nav__drop-title {
@@ -2212,8 +2217,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   .nav__drop-btn { width: 100%; justify-content: space-between; padding: var(--s-3) 0; font-size: 1.125rem; }
   .nav__item.is-current .nav__drop-btn { color: var(--c-orange); }
   .nav__item.is-current .nav__drop-btn::after { display: none; }
-  .nav__drop,
-  .nav__drop--wide.is-open {
+  .nav__drop {
     position: static;
     min-width: 0;
     display: none;
@@ -2222,8 +2226,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
     padding: 0 0 var(--s-3) var(--s-3);
     border-left: 2px solid #1F2228;
   }
-  .nav__drop.is-open, .nav__drop--wide.is-open { display: block; }
+  .nav__drop.is-open { display: block; }
   .nav__drop::before { display: none; }
+  .nav__drop--cols .nav__drop-list { columns: 1; }
   .nav__drop-title { color: #8A9099; padding: 0 var(--s-3); }
   .nav__links .nav__drop-link { color: #E3E6EB; padding: var(--s-2) var(--s-3); font-size: 1rem; }
   .nav__links .nav__drop-link:hover { background: #16181D; color: #fff; }
@@ -2248,29 +2253,20 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .footer-cta__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
 .contact__form { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 
-/* ---------- Home: hero con tipo de club rotativo ---------- */
-.sr-only {
-  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-}
-.rotator { display: inline-block; }
-.rotator em { display: inline-block; transition: opacity 250ms ease, transform 250ms ease; }
-.rotator.is-out em { opacity: 0; transform: translateY(0.25em); }
-@media (prefers-reduced-motion: reduce) {
-  .rotator em { transition: none; }
-}
-/* En móvil "asociación vecinal" ocupa dos líneas: se reserva el hueco
-   para que la página no salte cada vez que cambia la palabra. */
-@media (max-width: 480px) {
-  .rotator { display: block; min-height: 2.1em; }
-}
 .hero__note { margin: var(--s-4) 0 0; font-size: var(--fs-small); color: var(--c-mute); }
 
-/* Tarjetas de tipo de club (home) */
+/* ---------- Tarjetas de funcionalidad ---------- */
 .module__more { margin-top: auto; padding-top: var(--s-2); font-weight: var(--fw-semi); color: var(--c-teal); }
-.modules--4 { grid-template-columns: repeat(4, 1fr); }
+/* Una tarjeta puede ser el destino de un enlace del menú (/socio/#carpeta) */
+.module[id] { scroll-margin-top: calc(var(--nav-h) + 72px); }
+.module:target { border-color: var(--c-orange); box-shadow: 0 0 0 3px rgba(243, 146, 0, 0.18); }
+.module__list { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-small); color: var(--c-ink-soft); }
+.module__list li { display: flex; gap: var(--s-2); }
+.module__list li::before { content: "·"; color: var(--c-orange); font-weight: var(--fw-black); }
+.extras { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); }
+.section-cta { text-align: center; margin-top: var(--s-6); }
 
-/* ---------- "En la salida, sin listas de papel" ---------- */
+/* ---------- "El día de la salida" ---------- */
 .field { background: var(--c-ink); color: #fff; padding: var(--s-9) 0; }
 .field .p4c-section__eyebrow { color: var(--c-orange); }
 .field .p4c-section__title { color: #fff; }
@@ -2287,31 +2283,33 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .field__title { margin: 0 0 var(--s-2); font-size: 1.125rem; font-weight: var(--fw-bold); }
 .field__body { margin: 0; color: #B8BEC7; font-size: var(--fs-small); }
 
-/* ---------- Funcionalidades: grupos en la subnavegación ---------- */
-.product-subnav__list { gap: var(--s-3) var(--s-5); align-items: center; }
-.product-subnav__list .product-subnav__group {
-  font-size: var(--fs-tiny);
-  font-weight: var(--fw-bold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--c-ink);
-  padding-left: var(--s-5);
-  border-left: 1px solid var(--c-line);
-}
-.product-subnav__list .product-subnav__group:first-child { padding-left: 0; border-left: 0; }
-
-/* ---------- Para clubs: enlace a la página propia ---------- */
-.club-type { scroll-margin-top: calc(var(--nav-h) + var(--s-5)); }
-.club-type__more { font-weight: var(--fw-semi); color: var(--c-teal); }
-
-/* ---------- Página por tipo de club ---------- */
+/* ---------- Páginas Para el socio / Para el club ---------- */
 .vert-hero { padding: var(--s-8) 0 var(--s-7); }
 .vert-hero__grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--s-8); align-items: center; }
 .vert-hero__visual { justify-self: center; }
-.extras { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); }
+.vert-hero .chip { margin-bottom: var(--s-4); }
+.feat__subtitle { margin: var(--s-6) 0 var(--s-3); font-size: 1.125rem; font-weight: var(--fw-bold); }
+.extras--2 { grid-template-columns: repeat(2, 1fr); }
+/* Una sola fila: si no cabe, se desplaza en horizontal (la barra fija no cambia de alto) */
+.product-subnav__inner { min-width: 0; }
+.product-subnav__list {
+  gap: var(--s-5);
+  flex-wrap: nowrap;
+  justify-content: safe center;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.product-subnav__list::-webkit-scrollbar { display: none; }
+.product-subnav__list li { flex-shrink: 0; white-space: nowrap; }
+/* Un ancla secundaria dentro de una sección (p. ej. #notificaciones en #avisos) */
+.anchor { display: block; position: relative; top: calc(-1 * (var(--nav-h) + 72px)); visibility: hidden; }
+
+/* Carnet de socio (sobre la tarjeta QR) */
+.qr-card--carnet .qr-card__top { background: var(--c-teal); }
 
 @media (max-width: 1100px) {
-  .modules--4 { grid-template-columns: repeat(2, 1fr); }
   .field__grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 920px) {
@@ -2319,6 +2317,5 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   .extras { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
-  .modules--4, .field__grid { grid-template-columns: 1fr; }
-  .product-subnav__list .product-subnav__group { display: none; }
+  .field__grid { grid-template-columns: 1fr; }
 }

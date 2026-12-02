@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para el club — we'r club</title>
+  <meta name="description" content="Lo que tiene la junta de tu club de montaña: ajustes, personalización, roles y permisos, socios, material, actividades, merchandising, Escuela, comunicación, estadísticas y contabilidad.">
+<!-- partial:head -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16.png">
+  <link rel="shortcut icon" href="/assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="/assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#FF9500">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="we'r club">
+  <meta property="og:image" content="https://werclub.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1000">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap">
+  <link rel="stylesheet" href="/css/main.css">
+<!-- /partial:head -->
+</head>
+<body>
+
+<!-- partial:header -->
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container nav">
+    <a href="/" class="nav__logo" aria-label="we'r club, ir al inicio"></a>
+    <nav class="nav__menu" id="nav-menu" aria-label="Principal">
+      <ul class="nav__links">
+        <li class="nav__item" data-section="/socio/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-socio">
+            Para el socio
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--cols" id="drop-socio">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/socio/#avisos"><b>Avisos del club</b><span>El tablón oficial de la junta</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#notificaciones"><b>Notificaciones</b><span>Lo importante, en el móvil</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#material"><b>Alquiler de material</b><span>Reserva, recoge con QR y devuelve</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#actividades"><b>Inscripción a actividades</b><span>Salidas, cursos y coche compartido</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#merchandising"><b>Compra de merchandising</b><span>La equipación del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carpeta"><b>Carpeta del socio</b><span>Tus documentos del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#recibos"><b>Mis recibos</b><span>Cuotas y compras, con justificante</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carnet"><b>Carnet de socio</b><span>Digital, con QR</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#hitos"><b>Mis hitos y acreditaciones</b><span>Tu progreso y los cursos de la Escuela</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#perfil"><b>Mi perfil</b><span>Tus datos y preferencias</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/socio/">Ver todo lo que tiene el socio →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/club/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-club">
+            Para el club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--cols" id="drop-club">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/club/#ajustes"><b>Ajustes de la entidad</b><span>Datos, temporadas y categorías</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#personalizacion"><b>Personalización</b><span>Tu logo y tus colores</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#roles"><b>Roles y permisos</b><span>Cada uno ve lo que le toca</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#socios"><b>Gestión de socios</b><span>Altas, categorías y estado de cuota</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#material"><b>Gestión de materiales</b><span>Inventario con QR y caducidad de EPI</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#actividades"><b>Gestión de actividades</b><span>Cupos, niveles, coches y asistencia</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#merchandising"><b>Gestión de merchandising</b><span>Productos, tallas y encargos</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#escuela"><b>Escuela</b><span>Cursos, sesiones y certificados</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#comunicacion"><b>Comunicación</b><span>Tablón, chats y buzón del socio</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#estadisticas"><b>Estadísticas</b><span>El pulso del club</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#contabilidad"><b>CRM de contabilidad</b><span>Cobros, pendientes y conciliación</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/club/">Ver todo lo que tiene el club →</a>
+          </div>
+        </li>
+        <li><a href="/precios/">Precios</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="/entrar/" class="nav__login">Entrar</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+        <a href="/alta/" class="btn btn--primary">Prueba gratis</a>
+      </div>
+    </nav>
+    <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<!-- /partial:header -->
+
+<main id="contenido">
+
+<section class="vert-hero">
+  <div class="container vert-hero__grid">
+    <div>
+      <span class="chip">Para el club</span>
+      <h1 class="hero__title">La junta, con el club<br><em>en orden</em>.</h1>
+      <p class="hero__lead">Socios, material, salidas, Escuela, comunicación y cuentas en un solo panel. Cada persona de la junta ve lo que le toca y el club deja de depender de un Excel y de la memoria de alguien.</p>
+      <div class="hero__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--outline">Pide una demo</a>
+      </div>
+    </div>
+    <div class="vert-hero__visual">
+<div class="feat__visual">
+      <div class="appshot" aria-label="Pantalla de socios del tesorero">
+        <div class="appshot__hdr">
+          <div class="appshot__hdr-top">
+            <div class="appshot__brand">
+              <span class="appshot__logo">CM</span>
+              <span class="appshot__name">Club Montaña</span>
+            </div>
+            <span class="appshot__bell">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9zM10 21h4"/></svg>
+            </span>
+          </div>
+          <h2 class="appshot__h1">Socios</h2>
+          <div class="appshot__stats">
+            <div class="appshot__stat"><b class="accent">32</b><span>Activos</span></div>
+            <div class="appshot__stat"><b class="accent">24</b><span>Al día</span></div>
+            <div class="appshot__stat"><b>8</b><span>Pendientes</span></div>
+            <div class="appshot__stat"><b class="accent">1 080€</b><span>Cobrado</span></div>
+          </div>
+        </div>
+        <div class="appshot__main">
+          <div class="appshot__card">
+            <div class="appshot__card-head"><h3>Socios activos (32)</h3><a>Filtrar</a></div>
+            <div class="appshot__msg">
+              <span class="appshot__msg-avatar">AG</span>
+              <div class="appshot__msg-body">
+                <div class="appshot__msg-head">
+                  <span class="appshot__msg-from">Ana García</span>
+                  <span class="appshot__msg-date" style="color:#1F8A4C;font-weight:700">Al día</span>
+                </div>
+                <div class="appshot__msg-text">Adulto · desde 2019 · 14 salidas</div>
+              </div>
+            </div>
+            <div class="appshot__msg">
+              <span class="appshot__msg-avatar">MR</span>
+              <div class="appshot__msg-body">
+                <div class="appshot__msg-head">
+                  <span class="appshot__msg-from">Marcos Ríos</span>
+                  <span class="appshot__msg-date" style="color:#1F8A4C;font-weight:700">Al día</span>
+                </div>
+                <div class="appshot__msg-text">Juvenil · desde 2023 · 7 salidas</div>
+              </div>
+            </div>
+            <div class="appshot__msg">
+              <span class="appshot__msg-avatar">LC</span>
+              <div class="appshot__msg-body">
+                <div class="appshot__msg-head">
+                  <span class="appshot__msg-from">Lucía Campos</span>
+                  <span class="appshot__msg-date" style="color:#8A4A00;font-weight:700">Pendiente</span>
+                </div>
+                <div class="appshot__msg-text">Adulto · desde 2021 · 11 salidas</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<nav class="product-subnav" aria-label="Funcionalidades para el club">
+  <div class="container product-subnav__inner">
+    <ul class="product-subnav__list">
+      <li><a href="#ajustes">Ajustes</a></li>
+      <li><a href="#personalizacion">Personalización</a></li>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="#socios">Socios</a></li>
+      <li><a href="#material">Material</a></li>
+      <li><a href="#actividades">Actividades</a></li>
+      <li><a href="#merchandising">Merchandising</a></li>
+      <li><a href="#escuela">Escuela</a></li>
+      <li><a href="#comunicacion">Comunicación</a></li>
+      <li><a href="#estadisticas">Estadísticas</a></li>
+      <li><a href="#contabilidad">Contabilidad</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- CONFIGURACIÓN: ajustes, personalización, roles -->
+<section class="p4c-section">
+  <div class="container">
+    <div class="p4c-section__head">
+      <span class="p4c-section__eyebrow">Configuración</span>
+      <h2 class="p4c-section__title">El club, configurado a su manera.</h2>
+      <p class="p4c-section__lead">Se prepara una vez, en una tarde, y a partir de ahí la app trabaja como trabaja vuestro club.</p>
+    </div>
+    <div class="extras">
+      <article class="module" id="ajustes">
+        <span class="module__icon module__icon--ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></span>
+        <h3 class="module__title">Ajustes de la entidad</h3>
+        <p class="module__body">Los datos del club y sus reglas del juego.</p>
+        <ul class="module__list">
+          <li>Datos de la entidad y de contacto.</li>
+          <li>Temporadas y categorías de socio.</li>
+          <li>Cuotas por categoría y periodicidad.</li>
+        </ul>
+      </article>
+      <article class="module" id="personalizacion">
+        <span class="module__icon module__icon--orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 000 20c1 0 1.5-.8 1.5-1.5 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.8.7-1.5 1.5-1.5H16a6 6 0 006-6c0-4.9-4.5-8.8-10-8.8z"/></svg></span>
+        <h3 class="module__title">Personalización</h3>
+        <p class="module__body">Que los socios abran la app y vean su club.</p>
+        <ul class="module__list">
+          <li>Nombre, logo y color del club.</li>
+          <li>Módulos activos: solo los que uséis.</li>
+        </ul>
+      </article>
+      <article class="module" id="roles">
+        <span class="module__icon module__icon--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span>
+        <h3 class="module__title">Roles y permisos</h3>
+        <p class="module__body">Cada uno ve y hace lo que le toca, ni más ni menos.</p>
+        <ul class="module__list">
+          <li><span><b>Junta</b>: avisos oficiales, buzón y permisos.</span></li>
+          <li><span><b>Tesorería</b>: cuotas, cobros y conciliación.</span></li>
+          <li><span><b>Monitor o guía</b>: salidas, inscritos, coches y asistencia.</span></li>
+          <li><span><b>Socio</b>: su material, sus salidas y su cuota.</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GESTIÓN DE SOCIOS -->
+<section class="feat feat--teal feat--alt" id="socios">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Gestión de socios</span>
+      <h2 class="feat__title">La base de socios, siempre al día.</h2>
+      <p class="feat__lead">Altas, categorías y estado de cuota en tiempo real. La junta ve quién está al día, quién falta y quién necesita un empujón.</p>
+      <ul class="feat__list">
+        <li>Alta e invitación de socios con enlace único.</li>
+        <li>Importación desde vuestro Excel actual.</li>
+        <li>Categorías: adulto, juvenil, familiar, honor, baja temporal.</li>
+        <li>Historial de salidas, asistencias y pagos de cada socio.</li>
+        <li>Exportación a CSV o Excel en cualquier momento.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <div class="tesor" aria-label="Ejemplo de listado de socios">
+        <p class="tesor__title">Socios activos <span>TEMPORADA 2026</span></p>
+        <div class="tesor__row"><span class="tesor__avatar">AG</span><span class="tesor__name">Ana García · Adulto</span><span class="tesor__state tesor__state--ok">Al día</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">MR</span><span class="tesor__name">Marcos Ríos · Juvenil</span><span class="tesor__state tesor__state--ok">Al día</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">LC</span><span class="tesor__name">Lucía Campos · Adulto</span><span class="tesor__state tesor__state--pend">Pendiente</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">JV</span><span class="tesor__name">Jorge Valle · Adulto</span><span class="tesor__state tesor__state--ok">Al día</span></div>
+        <div class="tesor__foot"><span>Socios al día</span><b>24 / 32</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GESTIÓN DE MATERIALES -->
+<section class="feat feat--orange feat--reverse" id="material">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Gestión de materiales</span>
+      <h2 class="feat__title">Cada pieza, con nombre, fecha y caducidad.</h2>
+      <p class="feat__lead">Imprime el QR y pégalo en cada arnés, casco o cuerda. Desde ahí el club sabe quién lo tiene, hasta cuándo, en qué estado volvió y cuándo caduca el EPI.</p>
+      <ul class="feat__list">
+        <li>Inventario con foto, código, categoría y estado.</li>
+        <li>Préstamo con fecha de devolución y aviso automático al socio.</li>
+        <li>Caducidad de EPI con alerta 30 días antes.</li>
+        <li>Historial completo: quién lo tuvo, cuándo y en qué estado volvió.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <div class="tesor" aria-label="Ejemplo de inventario de material">
+        <p class="tesor__title">Material del club <span>INVENTARIO</span></p>
+        <div class="tesor__row"><span class="tesor__avatar">ARN</span><span class="tesor__name">Arnés · ARN-014</span><span class="tesor__state tesor__state--ok">Prestado</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">CAS</span><span class="tesor__name">Casco · CAS-032</span><span class="tesor__state tesor__state--ok">En el local</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">DIS</span><span class="tesor__name">Disipador · DIS-007</span><span class="tesor__state tesor__state--pend">Caduca en 30 días</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">CUE</span><span class="tesor__name">Cuerda 60 m · CUE-003</span><span class="tesor__state tesor__state--ok">En el local</span></div>
+        <div class="tesor__foot"><span>Piezas con QR</span><b>148</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GESTIÓN DE ACTIVIDADES -->
+<section class="feat feat--cobalt feat--alt" id="actividades">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Gestión de actividades</span>
+      <h2 class="feat__title">Una salida montada en un minuto.</h2>
+      <p class="feat__lead">El monitor crea la salida con cupo, nivel y material. Los socios se apuntan solos, los coches se reparten y la asistencia queda registrada.</p>
+      <ul class="feat__list">
+        <li>Alta de salida con cupo, nivel exigido y material requerido.</li>
+        <li>Inscritos y lista de espera en tiempo real.</li>
+        <li>Coche compartido con reparto automático de gastos.</li>
+        <li>Lista de asistencia al terminar, que suma al historial del socio.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <div class="sal" aria-label="Ejemplo de ficha de una salida">
+        <div class="sal__hero">
+          <div class="sal__date">Sábado 15 nov · 8:00</div>
+          <p class="sal__title">Vía ferrata del Cares</p>
+          <div class="sal__meta">Nivel K3 · 6 h · Guía: Marta R.</div>
+        </div>
+        <div class="sal__body">
+          <div class="sal__row"><span>Inscritos</span><b>12 / 15</b></div>
+          <div class="sal__row"><span>Lista de espera</span><b>3</b></div>
+          <div class="sal__row"><span>Material</span><b>Arnés · Casco · Disipador</b></div>
+          <div class="sal__cars">
+            <div class="sal__car"><b>Coche 1</b><span>lleno</span></div>
+            <div class="sal__car"><b>Coche 2</b><span>2 libres</span></div>
+            <div class="sal__car"><b>Coche 3</b><span>4 libres</span></div>
+          </div>
+          <span class="sal__cta">Pasar lista</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GESTIÓN DE MERCHANDISING -->
+<section class="feat feat--orange feat--reverse" id="merchandising">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Gestión de merchandising</span>
+      <h2 class="feat__title">La tienda del club, sin hojas de pedido.</h2>
+      <p class="feat__lead">Sube los productos, abre los encargos y reparte. El club ve qué hay que pedir, qué está pagado y qué falta por recoger.</p>
+      <ul class="feat__list">
+        <li>Productos con foto, tallas, precio y stock.</li>
+        <li>Encargos y pagos de los socios en un solo listado.</li>
+        <li>Control de recogidas.</li>
+      </ul>
+    </div>
+<div class="feat__visual">
+      <div class="appshot" aria-label="Pantalla de tienda del club">
+        <div class="appshot__hdr">
+          <div class="appshot__hdr-top">
+            <div class="appshot__brand">
+              <span class="appshot__logo">CM</span>
+              <span class="appshot__name">Club Montaña</span>
+            </div>
+            <span class="appshot__bell">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9zM10 21h4"/></svg>
+            </span>
+          </div>
+          <h2 class="appshot__h1">Tienda</h2>
+          <div class="appshot__stats">
+            <div class="appshot__stat"><b class="accent">12</b><span>Pedidos</span></div>
+            <div class="appshot__stat"><b>3</b><span>Pendientes</span></div>
+            <div class="appshot__stat"><b class="accent">8</b><span>En reparto</span></div>
+            <div class="appshot__stat"><b class="accent">540€</b><span>Temporada</span></div>
+          </div>
+        </div>
+        <div class="appshot__main">
+          <div class="appshot__card">
+            <div class="appshot__card-head"><h3>Camiseta técnica</h3><a>Ver</a></div>
+            <div class="appshot__act-row"><span>Precio</span><b>18 €</b></div>
+            <div class="appshot__act-row"><span>Tallas</span><b>S · M · L · XL</b></div>
+            <div class="appshot__act-row"><span>Stock</span><b>14 unidades</b></div>
+            <a class="appshot__btn">Añadir al carrito</a>
+          </div>
+          <div class="appshot__card">
+            <div class="appshot__card-head"><h3>Mi pedido</h3></div>
+            <div class="appshot__history-row">
+              <span>Camiseta · talla M</span>
+              <b>18 €</b>
+            </div>
+            <div class="appshot__history-row">
+              <span>Buff forro polar</span>
+              <b>12 €</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESCUELA -->
+<section class="feat feat--teal feat--alt" id="escuela">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Escuela</span>
+      <h2 class="feat__title">La formación del club, organizada.</h2>
+      <p class="feat__lead">Cursos de iniciación y perfeccionamiento con sus plazas, sus sesiones y su certificado. Lo que aprende cada socio queda en su ficha.</p>
+      <ul class="feat__list">
+        <li>Cursos con plazas, fechas y sesiones.</li>
+        <li>Asistencia por sesión.</li>
+        <li>Certificado al terminar, que aparece en las acreditaciones del socio.</li>
+      </ul>
+    </div>
+<div class="feat__visual">
+      <div class="appshot" aria-label="Pantalla de curso de escuela">
+        <div class="appshot__hdr">
+          <div class="appshot__hdr-top">
+            <div class="appshot__brand">
+              <span class="appshot__logo">CM</span>
+              <span class="appshot__name">Club Montaña</span>
+            </div>
+            <span class="appshot__bell">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9zM10 21h4"/></svg>
+            </span>
+          </div>
+          <h2 class="appshot__h1">Escuela</h2>
+          <div class="appshot__stats">
+            <div class="appshot__stat"><b class="accent">3</b><span>Cursos</span></div>
+            <div class="appshot__stat"><b class="accent">N2</b><span>Tu nivel</span></div>
+            <div class="appshot__stat"><b>15 mar</b><span>Próxima</span></div>
+            <div class="appshot__stat"><b class="accent">7/10</b><span>Plazas</span></div>
+          </div>
+        </div>
+        <div class="appshot__main">
+          <div class="appshot__card">
+            <div class="appshot__card-head"><h3>Iniciación a ferratas</h3></div>
+            <div class="appshot__act-row"><span>Duración</span><b>3 sesiones · 12 h</b></div>
+            <div class="appshot__act-row"><span>Nivel</span><b>Sin experiencia</b></div>
+            <div class="appshot__act-row"><span>Material</span><b>Incluido</b></div>
+            <div class="appshot__act-row"><span>Precio</span><b>60 €</b></div>
+            <a class="appshot__btn">Reservar plaza</a>
+          </div>
+          <div class="appshot__card">
+            <div class="appshot__card-head"><h3>Mis certificados</h3></div>
+            <div class="appshot__history-row">
+              <span>Orientación básica · 2025</span>
+              <span class="ok">OBTENIDO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMUNICACIÓN -->
+<section class="feat feat--ink feat--reverse" id="comunicacion">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Comunicación</span>
+      <h2 class="feat__title">Adiós al grupo de 180 personas.</h2>
+      <p class="feat__lead">Los avisos oficiales en el tablón, las conversaciones de cada salida en su chat y las consultas de los socios en el buzón de la junta.</p>
+      <ul class="feat__list">
+        <li>Tablón oficial con avisos de la junta y notificación en el móvil.</li>
+        <li>Un chat por actividad, solo con los inscritos.</li>
+        <li>Buzón del socio para escribir a la junta.</li>
+      </ul>
+    </div>
+<div class="feat__visual">
+      <div class="appshot" aria-label="Pantalla del tablón del socio">
+        <div class="appshot__hdr">
+          <div class="appshot__hdr-top">
+            <div class="appshot__brand">
+              <span class="appshot__logo">CM</span>
+              <span class="appshot__name">Club Montaña</span>
+            </div>
+            <span class="appshot__bell">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9zM10 21h4"/></svg>
+            </span>
+          </div>
+          <h2 class="appshot__h1">Tablón</h2>
+          <div class="appshot__stats">
+            <div class="appshot__stat"><b class="accent">3</b><span>Mensajes</span></div>
+            <div class="appshot__stat"><b class="accent">2</b><span>Chats</span></div>
+            <div class="appshot__stat"><b>1</b><span>Avisos</span></div>
+            <div class="appshot__stat"><b>12</b><span>Esta semana</span></div>
+          </div>
+        </div>
+        <div class="appshot__main">
+          <div class="appshot__card">
+            <div class="appshot__card-head"><h3>Mensajes (3)</h3></div>
+            <div class="appshot__msg">
+              <span class="appshot__msg-avatar appshot__msg-avatar--ink">CM</span>
+              <div class="appshot__msg-body">
+                <div class="appshot__msg-head">
+                  <span class="appshot__msg-from">Junta directiva</span>
+                  <span class="appshot__msg-date">18 dic</span>
+                </div>
+                <div class="appshot__msg-text"><span class="appshot__chip">AVISO</span>Cierre del local el 25 dic. Las llaves del día 24 se recogen hasta las 19:00.</div>
+              </div>
+            </div>
+            <div class="appshot__msg">
+              <span class="appshot__msg-avatar">MR</span>
+              <div class="appshot__msg-body">
+                <div class="appshot__msg-head">
+                  <span class="appshot__msg-from">Marta R. · Vía ferrata</span>
+                  <span class="appshot__msg-date">ahora</span>
+                </div>
+                <div class="appshot__msg-text">Llevo arnés de sobra por si alguien se olvida. ¿Quedamos a las 8 en la gasolinera?</div>
+              </div>
+            </div>
+            <div class="appshot__msg">
+              <span class="appshot__msg-avatar appshot__msg-avatar--ink">CM</span>
+              <div class="appshot__msg-body">
+                <div class="appshot__msg-head">
+                  <span class="appshot__msg-from">Tesorería</span>
+                  <span class="appshot__msg-date">ayer</span>
+                </div>
+                <div class="appshot__msg-text">Recordatorio: la cuota 2026 vence el 31 de enero.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTADÍSTICAS Y CONTABILIDAD -->
+<section class="feat feat--teal feat--alt" id="contabilidad">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">CRM de contabilidad</span>
+      <h2 class="feat__title">Las cuentas del club, sin perseguir a nadie.</h2>
+      <p class="feat__lead">La tesorería emite las cuotas de toda la temporada de una vez, cada socio recibe su enlace de pago y los cobros se ven en tiempo real.</p>
+      <ul class="feat__list">
+        <li>Cuotas anuales, trimestrales o puntuales con enlace de pago.</li>
+        <li>Cobros y pendientes en una sola pantalla, con justificante.</li>
+        <li>Conciliación con el banco.</li>
+        <li>Exportación a contabilidad.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <div class="tesor" aria-label="Ejemplo de la pantalla de tesorería">
+        <p class="tesor__title">Cuotas 2026 <span>TEMPORADA</span></p>
+        <div class="tesor__row"><span class="tesor__avatar">AG</span><span class="tesor__name">Ana García</span><span class="tesor__amount">45 €</span><span class="tesor__state tesor__state--ok">Pagada</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">MR</span><span class="tesor__name">Marcos Ríos</span><span class="tesor__amount">25 €</span><span class="tesor__state tesor__state--ok">Pagada</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">LC</span><span class="tesor__name">Lucía Campos</span><span class="tesor__amount">45 €</span><span class="tesor__state tesor__state--pend">Pendiente</span></div>
+        <div class="tesor__row"><span class="tesor__avatar">JV</span><span class="tesor__name">Jorge Valle</span><span class="tesor__amount">45 €</span><span class="tesor__state tesor__state--ok">Pagada</span></div>
+        <div class="tesor__foot"><span>Cobrado esta temporada</span><b>1 080 €</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="p4c-section">
+  <div class="container">
+    <div class="extras extras--2">
+      <article class="module" id="estadisticas">
+        <span class="module__icon module__icon--cobalt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
+        <h3 class="module__title">Estadísticas</h3>
+        <p class="module__body">El pulso del club de un vistazo, para decidir con datos en la junta.</p>
+        <ul class="module__list">
+          <li>Socios activos, altas y bajas por temporada.</li>
+          <li>Cuotas cobradas y pendientes.</li>
+          <li>Participación en salidas y ranking de asistencia.</li>
+          <li>Uso del material y piezas a punto de caducar.</li>
+        </ul>
+      </article>
+      <article class="module">
+        <span class="module__icon module__icon--orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        <h3 class="module__title">Y lo que ve el socio</h3>
+        <p class="module__body">Todo lo que la junta gestiona aquí, el socio lo tiene en su móvil: avisos, salidas, material, recibos y carnet.</p>
+        <a class="module__more" href="/socio/">Ver lo que tiene el socio →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="footer-cta">
+  <div class="container footer-cta__row">
+    <h2 class="footer-cta__title">¿Lo vemos en tu <em>club</em>?</h2>
+    <div class="footer-cta__actions">
+      <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+    </div>
+  </div>
+</section>
+
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a href="/" class="nav__logo site-footer__logo" aria-label="we'r club, ir al inicio"></a>
+      <p>La app de tu club de montaña: socios, material, salidas y avisos en un solo sitio.</p>
+      <div class="site-footer__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      </div>
+    </div>
+    <nav class="site-footer__col" aria-label="Para el socio">
+      <p class="site-footer__title">Para el socio</p>
+      <ul>
+        <li><a href="/socio/#avisos">Avisos y notificaciones</a></li>
+        <li><a href="/socio/#material">Alquiler de material</a></li>
+        <li><a href="/socio/#actividades">Inscripción a actividades</a></li>
+        <li><a href="/socio/#carnet">Carnet de socio</a></li>
+        <li><a href="/socio/#recibos">Mis recibos</a></li>
+        <li><a href="/socio/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="Para el club">
+      <p class="site-footer__title">Para el club</p>
+      <ul>
+        <li><a href="/club/#socios">Gestión de socios</a></li>
+        <li><a href="/club/#material">Gestión de materiales</a></li>
+        <li><a href="/club/#actividades">Gestión de actividades</a></li>
+        <li><a href="/club/#comunicacion">Comunicación</a></li>
+        <li><a href="/club/#contabilidad">CRM de contabilidad</a></li>
+        <li><a href="/club/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="we'r club">
+      <p class="site-footer__title">we'r club</p>
+      <ul>
+        <li><a href="/precios/">Precios</a></li>
+        <li><a href="/alta/">Crear un club</a></li>
+        <li><a href="/entrar/">Entrar</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>© 2026 we'r club</span>
+    <a href="/legal/privacidad/">Privacidad</a>
+    <a href="/legal/condiciones/">Condiciones</a>
+  </div>
+</footer>
+<script src="/js/nav.js" defer></script>
+<!-- /partial:footer -->
+
+</body>
+</html>

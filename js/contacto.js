@@ -12,7 +12,7 @@
     const title = document.getElementById('contact-form-title');
     const msg = document.getElementById('f-msg');
     if (title) title.textContent = 'Pide una demo.';
-    if (msg) msg.placeholder = 'Cuéntanos qué tipo de club es, cuántos socios tenéis y qué os gustaría ver en la demo.';
+    if (msg) msg.placeholder = 'Cuéntanos cómo es vuestro club, cuántos socios tenéis y qué os gustaría ver en la demo.';
     // En móvil el formulario queda debajo de los canales: lo acercamos.
     // Se espera a que cargue todo (fuentes incluidas) para medir bien.
     const form = document.getElementById('contact-form');
