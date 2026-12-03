@@ -2106,3 +2106,258 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 @media (max-width: 480px) {
   .roles { grid-template-columns: 1fr; }
 }
+
+/* =====================================================================
+   Nueva organización: menús desplegables, pie con CTA, secciones de la
+   home y páginas por tipo de club.
+   ===================================================================== */
+
+/* ---------- Botón fantasma (sobre fondos oscuros) ---------- */
+.btn--ghost {
+  background: transparent;
+  color: #fff;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45);
+}
+.btn--ghost:hover { box-shadow: inset 0 0 0 1.5px #fff; }
+
+/* ---------- Menús desplegables ---------- */
+.nav__item { position: relative; }
+.nav__drop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #C5C9D2;
+  font-weight: var(--fw-medium);
+  padding: 10px 0;
+  position: relative;
+  transition: color 150ms ease;
+}
+.nav__drop-btn:hover,
+.nav__drop-btn[aria-expanded="true"],
+.nav__item.is-current .nav__drop-btn { color: #fff; }
+.nav__drop-btn svg { width: 14px; height: 14px; transition: transform 150ms ease; }
+.nav__drop-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.nav__item.is-current .nav__drop-btn::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 20px; bottom: 4px;
+  height: 3px;
+  background: var(--c-orange);
+  border-radius: 2px;
+}
+
+.nav__drop {
+  display: none;
+  position: absolute;
+  top: calc(100% + 12px);
+  left: -20px;
+  min-width: 340px;
+  background: var(--c-surface);
+  color: var(--c-ink);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-mockup);
+  padding: var(--s-3);
+}
+/* Puente invisible para que el ratón no "caiga" en el hueco al bajar */
+.nav__drop::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
+.nav__drop.is-open { display: block; }
+/* Desplegable con la lista en dos columnas (Para el socio / Para el club) */
+.nav__drop--cols { min-width: 600px; }
+.nav__drop--cols .nav__drop-list { columns: 2; column-gap: var(--s-2); }
+.nav__drop--cols .nav__drop-list li { break-inside: avoid; }
+@media (hover: hover) and (min-width: 901px) {
+  .nav__item:hover > .nav__drop { display: block; }
+}
+/* En escritorio estrecho, el segundo desplegable se desplaza para no salirse por la derecha */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav__item + .nav__item > .nav__drop--cols { left: -200px; }
+}
+
+.nav__drop-title {
+  margin: var(--s-2) 0 var(--s-1);
+  padding: 0 12px;
+  font-size: var(--fs-tiny);
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-mute);
+}
+.nav__drop-list { list-style: none; margin: 0; padding: 0; }
+.nav__links .nav__drop-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: var(--r-md);
+  color: var(--c-ink);
+}
+.nav__links .nav__drop-link:hover { background: var(--c-surface-2); color: var(--c-ink); }
+.nav__drop-link b { font-weight: var(--fw-semi); }
+.nav__drop-link span { font-size: var(--fs-small); color: var(--c-mute); line-height: 1.35; }
+.nav__links .nav__drop-all {
+  grid-column: 1 / -1;
+  display: block;
+  margin-top: var(--s-2);
+  padding: 12px;
+  border-top: 1px solid var(--c-line);
+  color: var(--c-teal);
+  font-weight: var(--fw-semi);
+  font-size: var(--fs-small);
+}
+.nav__links .nav__drop-all:hover { color: var(--c-teal-dark); }
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .nav__menu { margin-left: var(--s-5); }
+  .nav__links { gap: var(--s-5); }
+  .nav__actions .btn--ghost { display: none; }
+}
+
+@media (max-width: 900px) {
+  .nav__menu { max-height: calc(100vh - var(--nav-h)); overflow-y: auto; }
+  .nav__drop-btn { width: 100%; justify-content: space-between; padding: var(--s-3) 0; font-size: 1.125rem; }
+  .nav__item.is-current .nav__drop-btn { color: var(--c-orange); }
+  .nav__item.is-current .nav__drop-btn::after { display: none; }
+  .nav__drop {
+    position: static;
+    min-width: 0;
+    display: none;
+    background: transparent;
+    box-shadow: none;
+    padding: 0 0 var(--s-3) var(--s-3);
+    border-left: 2px solid #1F2228;
+  }
+  .nav__drop.is-open { display: block; }
+  .nav__drop::before { display: none; }
+  .nav__drop--cols .nav__drop-list { columns: 1; }
+  .nav__drop-title { color: #8A9099; padding: 0 var(--s-3); }
+  .nav__links .nav__drop-link { color: #E3E6EB; padding: var(--s-2) var(--s-3); font-size: 1rem; }
+  .nav__links .nav__drop-link:hover { background: #16181D; color: #fff; }
+  .nav__drop-link span { color: #8A9099; }
+  .nav__links .nav__drop-all { border-top: 0; margin-top: 0; padding: var(--s-2) var(--s-3); color: var(--c-orange); }
+  .nav__actions .btn { width: 100%; }
+}
+
+/* ---------- Pie ---------- */
+.site-footer__ctas { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+.site-footer__ctas .btn { padding: 10px 18px; font-size: var(--fs-small); }
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+  margin-top: var(--s-7);
+  padding-top: var(--s-5);
+  border-top: 1px solid #1A1C20;
+}
+.site-footer__bottom a { color: #9A9FA7; }
+.site-footer__bottom a:hover { color: #fff; }
+.footer-cta__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.contact__form { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
+
+.hero__note { margin: var(--s-4) 0 0; font-size: var(--fs-small); color: var(--c-mute); }
+
+/* ---------- Tarjetas de funcionalidad ---------- */
+.module__more { margin-top: auto; padding-top: var(--s-2); font-weight: var(--fw-semi); color: var(--c-teal); }
+/* Una tarjeta puede ser el destino de un enlace del menú (/socio/#carpeta) */
+.module[id] { scroll-margin-top: calc(var(--nav-h) + 72px); }
+.module:target { border-color: var(--c-orange); box-shadow: 0 0 0 3px rgba(243, 146, 0, 0.18); }
+.module__list { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-small); color: var(--c-ink-soft); }
+.module__list li { display: flex; gap: var(--s-2); }
+.module__list li::before { content: "·"; color: var(--c-orange); font-weight: var(--fw-black); }
+.extras { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); }
+.section-cta { text-align: center; margin-top: var(--s-6); }
+
+/* ---------- "El día de la salida" ---------- */
+.field { background: var(--c-ink); color: #fff; padding: var(--s-9) 0; }
+.field .p4c-section__eyebrow { color: var(--c-orange); }
+.field .p4c-section__title { color: #fff; }
+.field .p4c-section__lead { color: #B8BEC7; }
+.field__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s-5); }
+.field__card { background: #16181D; border: 1px solid #23262D; border-radius: var(--r-xl); padding: var(--s-6); }
+.field__icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  background: var(--c-orange); color: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-bottom: var(--s-4);
+}
+.field__icon svg { width: 22px; height: 22px; }
+.field__title { margin: 0 0 var(--s-2); font-size: 1.125rem; font-weight: var(--fw-bold); }
+.field__body { margin: 0; color: #B8BEC7; font-size: var(--fs-small); }
+
+/* ---------- Páginas Para el socio / Para el club ---------- */
+.vert-hero { padding: var(--s-8) 0 var(--s-7); }
+.vert-hero__grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--s-8); align-items: center; }
+.vert-hero__visual { justify-self: center; }
+.vert-hero .chip { margin-bottom: var(--s-4); }
+.feat__subtitle { margin: var(--s-6) 0 var(--s-3); font-size: 1.125rem; font-weight: var(--fw-bold); }
+.extras--2 { grid-template-columns: repeat(2, 1fr); }
+/* Una sola fila: si no cabe, se desplaza en horizontal (la barra fija no cambia de alto) */
+.product-subnav__inner { min-width: 0; }
+.product-subnav__list {
+  gap: var(--s-5);
+  flex-wrap: nowrap;
+  justify-content: safe center;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.product-subnav__list::-webkit-scrollbar { display: none; }
+.product-subnav__list li { flex-shrink: 0; white-space: nowrap; }
+/* Un ancla secundaria dentro de una sección (p. ej. #notificaciones en #avisos) */
+.anchor { display: block; position: relative; top: calc(-1 * (var(--nav-h) + 72px)); visibility: hidden; }
+
+/* Carnet de socio (sobre la tarjeta QR) */
+.qr-card--carnet .qr-card__top { background: var(--c-teal); }
+
+@media (max-width: 1100px) {
+  .field__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 920px) {
+  .vert-hero__grid { grid-template-columns: 1fr; gap: var(--s-7); }
+  .extras { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .field__grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Capturas reales de la app ---------- */
+.shot-phone {
+  width: 290px;
+  max-width: 100%;
+  margin: 0;
+  background: #111;
+  border-radius: 42px;
+  padding: 10px;
+  box-shadow: var(--shadow-mockup);
+}
+.shot-phone img { display: block; width: 100%; height: auto; border-radius: 32px; }
+.shot-pair { display: flex; gap: var(--s-5); align-items: flex-start; justify-content: center; }
+.shot-pair .shot-phone { width: 250px; }
+.shot-pair .shot-phone + .shot-phone { margin-top: var(--s-8); }
+.shot-browser {
+  width: 100%;
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-mockup);
+  overflow: hidden;
+}
+.shot-browser::before {
+  content: "";
+  display: block;
+  height: 26px;
+  background:
+    radial-gradient(circle, #FF5F57 4px, transparent 5px) 14px 50% / 14px 14px no-repeat,
+    radial-gradient(circle, #FEBC2E 4px, transparent 5px) 32px 50% / 14px 14px no-repeat,
+    radial-gradient(circle, #28C840 4px, transparent 5px) 50px 50% / 14px 14px no-repeat,
+    #ECEEF2;
+  border-bottom: 1px solid var(--c-line);
+}
+.shot-browser img { display: block; width: 100%; height: auto; }
+.feat__visual--wide, .vert-hero__visual--wide { justify-self: stretch; display: block; }
+@media (max-width: 560px) {
+  .shot-pair .shot-phone { width: 46%; }
+  .shot-pair .shot-phone + .shot-phone { margin-top: var(--s-6); }
+}
+.hero__grid > .shot-phone { justify-self: center; }
