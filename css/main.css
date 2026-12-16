@@ -2290,6 +2290,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .vert-hero .chip { margin-bottom: var(--s-4); }
 .feat__subtitle { margin: var(--s-6) 0 var(--s-3); font-size: 1.125rem; font-weight: var(--fw-bold); }
 .extras--2 { grid-template-columns: repeat(2, 1fr); }
+.extras--1 { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
 /* Una sola fila: si no cabe, se desplaza en horizontal (la barra fija no cambia de alto) */
 .product-subnav__inner { min-width: 0; }
 .product-subnav__list {
