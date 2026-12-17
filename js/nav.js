@@ -25,11 +25,16 @@
     dropBtns.forEach((b) => { if (b !== except) setDrop(b, false); });
   }
 
+  // Primer clic: abre el desplegable. Segundo clic con el desplegable
+  // abierto: lleva a la página de esa sección (/socio/, /club/…).
   dropBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const open = btn.getAttribute('aria-expanded') !== 'true';
+      if (btn.getAttribute('aria-expanded') === 'true') {
+        const page = btn.closest('.nav__item')?.dataset.section;
+        if (page) { location.href = page; return; }
+      }
       closeDrops(btn);
-      setDrop(btn, open);
+      setDrop(btn, true);
     });
   });
 
