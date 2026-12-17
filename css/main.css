@@ -671,6 +671,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .feat--teal   .feat__eyebrow { color: var(--c-teal); }
 .feat--ink    .feat__eyebrow { color: var(--c-ink); }
 .feat--cobalt .feat__eyebrow { color: var(--c-action); }
+.feat .feat__eyebrow--blue { color: var(--c-action); }
+.feat .feat__eyebrow--orange { color: var(--c-orange); }
+.feat__title em { color: var(--c-orange); font-style: normal; }
 
 .feat__title {
   font-size: var(--fs-h1);
@@ -715,6 +718,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .feat--teal   .feat__list li::before { background-color: var(--c-teal); }
 .feat--ink    .feat__list li::before { background-color: var(--c-ink); }
 .feat--cobalt .feat__list li::before { background-color: var(--c-action); }
+.feat .feat__list--blue li::before { background-color: var(--c-action); }
 
 /* Visual: app shot (replica of real app screens) */
 .appshot {
