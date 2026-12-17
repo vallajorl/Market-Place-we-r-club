@@ -565,7 +565,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .site-footer { padding: var(--s-8) 0 var(--s-7); }
 .site-footer__grid {
   display: grid;
-  grid-template-columns: 1.6fr repeat(3, 1fr);
+  grid-template-columns: 1.6fr repeat(4, 1fr);
   gap: var(--s-6);
 }
 .site-footer__brand p { margin: var(--s-4) 0 0; max-width: 32ch; }
@@ -2146,6 +2146,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  white-space: nowrap;
   color: #C5C9D2;
   font-weight: var(--fw-medium);
   padding: 10px 0;
@@ -2383,43 +2384,62 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 }
 .hero__grid > .shot-phone { justify-self: center; }
 
-/* ---------- Capturas en 3D: inclinación y canto del móvil ----------
-   Cada captura se gira hacia su texto. Por defecto la imagen está a la
-   derecha y mira a la izquierda; en .feat--reverse está a la izquierda y
-   mira a la derecha. --edge dice hacia qué lado asoma el canto. */
+/* ---------- Capturas en 3D: el móvil es un bloque con grosor ----------
+   El marco (.shot-phone__edge) son 12 capas con la forma del móvil,
+   apiladas hacia atrás en 3D. Al girar el móvil se ve su canto real, y al
+   ponerse de frente el canto queda oculto detrás de la pantalla.
+   Cada móvil se gira hacia su texto: por defecto la imagen está a la
+   derecha y mira a la izquierda; en .feat--reverse, al revés. */
 .shot-phone {
-  --ry: -16deg; --rz: 1.5deg; --edge: 1;
-  transform: perspective(1600px) rotateY(var(--ry)) rotateX(6deg) rotateZ(var(--rz));
-  transform-origin: 50% 50%;
-  transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+  --ry: -18deg; --rx: 7deg; --rz: 1.5deg; --t: 26px; --sx: 1;
+  position: relative;
+  transform-style: preserve-3d;
+  transform: perspective(1400px) rotateY(var(--ry)) rotateX(var(--rx)) rotateZ(var(--rz));
+  transition: transform .8s cubic-bezier(.2, .8, .2, 1), box-shadow .8s cubic-bezier(.2, .8, .2, 1);
   box-shadow:
     inset 0 0 0 1.5px #2C2D31,
-    calc(var(--edge) * 1px) 0 0 #3A3B40,
-    calc(var(--edge) * 2px) 0 0 #34353A,
-    calc(var(--edge) * 3px) 0 0 #2E2F33,
-    calc(var(--edge) * 4px) 1px 0 #28292D,
-    calc(var(--edge) * 5px) 1px 0 #232428,
-    calc(var(--edge) * 6px) 1px 0 #1E1F22,
-    calc(var(--edge) * 7px) 2px 0 #18191B,
-    calc(var(--edge) * 8px) 2px 0 #131416,
-    calc(var(--edge) * 36px) 44px 70px rgba(10, 10, 10, .34),
-    calc(var(--edge) * 14px) 18px 30px rgba(10, 10, 10, .20),
-    calc(var(--edge) * 4px) 6px 10px rgba(10, 10, 10, .12);
+    calc(var(--sx) * 40px) 46px 70px rgba(10, 10, 10, .32),
+    calc(var(--sx) * 16px) 20px 30px rgba(10, 10, 10, .18);
 }
+.shot-phone img { position: relative; transform: translateZ(.5px); }
+.shot-phone__edge { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
+.shot-phone__edge i {
+  position: absolute; inset: 0; border-radius: inherit; border-radius: 42px;
+  background: #3E3F45;
+  transform: translateZ(calc(var(--t) * var(--k) / -12));
+}
+.shot-phone__edge i:nth-child(1)  { --k: 1;  background: #6A6B71; }
+.shot-phone__edge i:nth-child(2)  { --k: 2;  background: #5C5D63; }
+.shot-phone__edge i:nth-child(3)  { --k: 3;  background: #525359; }
+.shot-phone__edge i:nth-child(4)  { --k: 4;  background: #4B4C52; }
+.shot-phone__edge i:nth-child(5)  { --k: 5;  background: #46474C; }
+.shot-phone__edge i:nth-child(6)  { --k: 6;  background: #424348; }
+.shot-phone__edge i:nth-child(7)  { --k: 7;  background: #3E3F44; }
+.shot-phone__edge i:nth-child(8)  { --k: 8;  background: #3A3B40; }
+.shot-phone__edge i:nth-child(9)  { --k: 9;  background: #35363B; }
+.shot-phone__edge i:nth-child(10) { --k: 10; background: #303135; }
+.shot-phone__edge i:nth-child(11) { --k: 11; background: #2A2B2F; }
+.shot-phone__edge i:nth-child(12) { --k: 12; background: #1E1F22; }
 .shot-phone::after {
   /* brillo suave sobre la pantalla, como un cristal */
   content: ""; position: absolute; inset: 10px; border-radius: 32px; pointer-events: none;
+  transform: translateZ(1px);
   background: linear-gradient(115deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, 0) 38%);
 }
-.shot-phone { position: relative; }
-.feat--reverse .shot-phone { --ry: 16deg; --rz: -1.5deg; --edge: -1; }
+.feat--reverse .shot-phone { --ry: 18deg; --rz: -1.5deg; --sx: -1; }
+.shot-pair .shot-phone { --t: 22px; }
 .shot-pair .shot-phone + .shot-phone { --rz: 0deg; }
-.shot-phone:hover { transform: perspective(1600px) rotateY(calc(var(--ry) * .12)) rotateX(1deg) rotateZ(0deg); }
-
+.shot-phone:hover {
+  --ry: 0deg; --rx: 0deg; --rz: 0deg; --sx: 0;
+}
+.feat--reverse .shot-phone:hover { --ry: 0deg; --rz: 0deg; --sx: 0; }
 
 @media (max-width: 920px) {
-  .shot-phone { --ry: -10deg; --rz: 1deg; }
-  .feat--reverse .shot-phone { --ry: 10deg; --rz: -1deg; }
+  .shot-phone { --ry: -12deg; --rz: 1deg; }
+  .feat--reverse .shot-phone { --ry: 12deg; --rz: -1deg; }
+}
+@media (max-width: 560px) {
+  .shot-pair .shot-phone { --t: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .shot-phone { transition: none; }

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestión del día a día — we'r club</title>
+  <meta name="description" content="Los responsables de tu club de montaña gestionan desde el móvil: préstamos de material con QR, asistencia a las salidas, avisos de la junta y recibos.">
+<!-- partial:head -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16.png">
+  <link rel="shortcut icon" href="/assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="/assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#FF9500">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="we'r club">
+  <meta property="og:image" content="https://werclub.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1000">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap">
+  <link rel="stylesheet" href="/css/main.css">
+<!-- /partial:head -->
+</head>
+<body>
+
+<!-- partial:header -->
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="container nav">
+    <a href="/" class="nav__logo" aria-label="we'r club, ir al inicio"></a>
+    <nav class="nav__menu" id="nav-menu" aria-label="Principal">
+      <ul class="nav__links">
+        <li class="nav__item" data-section="/socio/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-socio">
+            Para el socio
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--cols" id="drop-socio">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/socio/#avisos"><b>Avisos del club</b><span>El tablón oficial de la junta</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#notificaciones"><b>Notificaciones</b><span>Lo importante, en el móvil</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#material"><b>Alquiler de material</b><span>Reserva, recoge con QR y devuelve</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#actividades"><b>Inscripción a actividades</b><span>Salidas, cursos y coche compartido</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#merchandising"><b>Compra de merchandising</b><span>La equipación del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carpeta"><b>Carpeta del socio</b><span>Tus documentos del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#recibos"><b>Mis recibos</b><span>Cuotas y compras, con justificante</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carnet"><b>Carnet de socio</b><span>Digital, con acreditaciones</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#hitos"><b>Mis hitos y acreditaciones</b><span>Tu progreso y los cursos de la Escuela</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#perfil"><b>Mi perfil</b><span>Tus datos y preferencias</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/socio/">Ver todo lo que tiene el socio →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/dia-a-dia/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-dia">
+            Día a día
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-dia">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/dia-a-dia/#material"><b>Responsable de material</b><span>Préstamos y devoluciones con QR</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#salidas"><b>Monitor o guía</b><span>Inscritos y asistencia en la salida</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#junta"><b>Junta</b><span>Avisos y quién los ha leído</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#tesoreria"><b>Tesorería</b><span>Recibos del club, en orden</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/dia-a-dia/">Ver la gestión del día a día →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/club/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-club">
+            Para el club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--cols" id="drop-club">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/club/#ajustes"><b>Ajustes de la entidad</b><span>Datos, temporadas y categorías</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#personalizacion"><b>Personalización</b><span>Tu logo y tus colores</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#roles"><b>Roles y permisos</b><span>Cada uno ve lo que le toca</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#socios"><b>Gestión de socios</b><span>Altas, categorías y estado de cuota</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#material"><b>Gestión de materiales</b><span>Inventario con QR y caducidad de EPI</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#actividades"><b>Gestión de actividades</b><span>Cupos, niveles, coches y asistencia</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#merchandising"><b>Gestión de merchandising</b><span>Productos, tallas y encargos</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#escuela"><b>Escuela</b><span>Cursos, sesiones y certificados</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#carpeta"><b>Carpeta del socio</b><span>Documentos del club y papeles de cada socio</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#comunicacion"><b>Comunicación</b><span>Tablón, chats y buzón del socio</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#estadisticas"><b>Estadísticas</b><span>El pulso del club</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#contabilidad"><b>CRM de contabilidad</b><span>Cobros, pendientes y conciliación</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#herramientas"><b>Herramientas</b><span>Presupuesto, licencias e informes</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/club/">Ver todo lo que tiene el club →</a>
+          </div>
+        </li>
+        <li><a href="/precios/">Precios</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="/entrar/" class="nav__login">Entrar</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+        <a href="/alta/" class="btn btn--primary">Prueba gratis</a>
+      </div>
+    </nav>
+    <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<!-- /partial:header -->
+
+<main id="contenido">
+
+<section class="vert-hero">
+  <div class="container vert-hero__grid">
+    <div>
+      <span class="chip">Gestión del día a día</span>
+      <h1 class="hero__title">El club se lleva<br>desde el <em>móvil</em>.</h1>
+      <p class="hero__lead">Quien lleva el material, quien guía la salida, la junta y tesorería gestionan lo suyo desde el móvil, en el local o en el monte. Sin esperar a estar delante del ordenador.</p>
+      <div class="hero__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--outline">Pide una demo</a>
+      </div>
+    </div>
+    <div class="vert-hero__visual">
+      <div class="shot-pair"><figure class="shot-phone"><span class="shot-phone__edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><img src="/assets/app/dia-material.jpg" alt="Pantalla de material para el responsable, con los alquileres por gestionar, las reservas y los préstamos activos" width="780" height="1688" loading="lazy"></figure><figure class="shot-phone"><span class="shot-phone__edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><img src="/assets/app/dia-asistencia.jpg" alt="Pantalla de asistencia de una salida, con los inscritos y un interruptor para marcar quién ha venido" width="780" height="1688" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<nav class="product-subnav" aria-label="Gestión del día a día">
+  <div class="container product-subnav__inner">
+    <ul class="product-subnav__list">
+      <li><a href="#material">Responsable de material</a></li>
+      <li><a href="#salidas">Monitor o guía</a></li>
+      <li><a href="#junta">Junta</a></li>
+      <li><a href="#tesoreria">Tesorería</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- RESPONSABLE DE MATERIAL -->
+<section class="feat feat--orange" id="material">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Responsable de material</span>
+      <h2 class="feat__title">El préstamo, en el local y con el móvil en la mano.</h2>
+      <p class="feat__lead">Quien lleva el material ve de un vistazo qué hay que preparar, qué está reservado y qué tiene cada socio. Entrega y recoge escaneando el QR de cada pieza.</p>
+      <ul class="feat__list">
+        <li>Alquileres por gestionar, reservas y préstamos activos en la portada.</li>
+        <li>Entrega y devolución escaneando el QR de la pieza.</li>
+        <li>Alta de material nuevo con foto, desde el propio móvil.</li>
+        <li>Mensaje a quienes tienen material pendiente de devolver.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <figure class="shot-phone"><span class="shot-phone__edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><img src="/assets/app/dia-material.jpg" alt="Pantalla de material para el responsable, con los alquileres por gestionar, las reservas y los préstamos activos" width="780" height="1688" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MONITOR O GUÍA -->
+<section class="feat feat--cobalt feat--alt feat--reverse" id="salidas">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Monitor o guía</span>
+      <h2 class="feat__title">Pasar lista en el aparcamiento, no en casa.</h2>
+      <p class="feat__lead">El monitor abre la salida, ve quién se ha inscrito y marca quién ha venido. Si la salida es de un curso de la Escuela, la asistencia cuenta para las competencias del socio.</p>
+      <ul class="feat__list">
+        <li>Lista de inscritos y lista de espera de cada salida.</li>
+        <li>Asistencia con un toque por persona.</li>
+        <li>Competencias de la Escuela validadas al aplicar la asistencia.</li>
+        <li>Chat de la actividad para avisar de última hora.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <figure class="shot-phone"><span class="shot-phone__edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><img src="/assets/app/dia-asistencia.jpg" alt="Pantalla de asistencia de una salida, con los inscritos y un interruptor para marcar quién ha venido" width="780" height="1688" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- JUNTA -->
+<section class="feat feat--ink" id="junta">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Junta</span>
+      <h2 class="feat__title">Un aviso, y saber quién lo ha leído.</h2>
+      <p class="feat__lead">La junta publica los avisos oficiales desde el móvil y ve qué socios los han leído y cuáles no. Lo importante deja de perderse en los grupos.</p>
+      <ul class="feat__list">
+        <li>Publicar un aviso oficial en un momento.</li>
+        <li>Porcentaje de lectura y lista de quién lo ha leído y quién no.</li>
+        <li>Avisos activos y archivados, separados.</li>
+        <li>Buzón del socio para contestar desde el móvil.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <figure class="shot-phone"><span class="shot-phone__edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><img src="/assets/app/dia-avisos.jpg" alt="Pantalla de avisos publicados, con un aviso de la cena de Navidad, el porcentaje de lectura y quién lo ha leído" width="780" height="1688" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TESORERÍA -->
+<section class="feat feat--teal feat--alt feat--reverse" id="tesoreria">
+  <div class="container feat__grid">
+    <div class="feat__text">
+      <span class="feat__eyebrow">Tesorería</span>
+      <h2 class="feat__title">Cada cobro, con su recibo y en orden.</h2>
+      <p class="feat__lead">Tesorería consulta los recibos que va generando el club, de cuotas, alquileres y merchandising, y los exporta a Excel cuando los necesita.</p>
+      <ul class="feat__list">
+        <li>Recibos numerados por año, con socio, concepto e importe.</li>
+        <li>Cuotas, alquileres y pedidos de merchandising en la misma lista.</li>
+        <li>Exportación a Excel en un toque.</li>
+        <li>La contabilidad completa, en el CRM de ordenador.</li>
+      </ul>
+    </div>
+    <div class="feat__visual">
+      <figure class="shot-phone"><span class="shot-phone__edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><img src="/assets/app/dia-recibos.jpg" alt="Pantalla de recibos del club, numerados por año, con el socio, el concepto y el importe" width="780" height="1688" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="footer-cta">
+  <div class="container footer-cta__row">
+    <h2 class="footer-cta__title">¿Quién lleva tu <em>club</em>?</h2>
+    <div class="footer-cta__actions">
+      <a href="/club/" class="btn btn--ghost">Ver el CRM del club</a>
+      <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+    </div>
+  </div>
+</section>
+
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a href="/" class="nav__logo site-footer__logo" aria-label="we'r club, ir al inicio"></a>
+      <p>La app de tu club de montaña: socios, material, salidas y avisos en un solo sitio.</p>
+      <div class="site-footer__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      </div>
+    </div>
+    <nav class="site-footer__col" aria-label="Para el socio">
+      <p class="site-footer__title">Para el socio</p>
+      <ul>
+        <li><a href="/socio/#avisos">Avisos y notificaciones</a></li>
+        <li><a href="/socio/#material">Alquiler de material</a></li>
+        <li><a href="/socio/#actividades">Inscripción a actividades</a></li>
+        <li><a href="/socio/#carnet">Carnet de socio</a></li>
+        <li><a href="/socio/#recibos">Mis recibos</a></li>
+        <li><a href="/socio/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="Gestión del día a día">
+      <p class="site-footer__title">Día a día</p>
+      <ul>
+        <li><a href="/dia-a-dia/#material">Responsable de material</a></li>
+        <li><a href="/dia-a-dia/#salidas">Monitor o guía</a></li>
+        <li><a href="/dia-a-dia/#junta">Junta</a></li>
+        <li><a href="/dia-a-dia/#tesoreria">Tesorería</a></li>
+        <li><a href="/dia-a-dia/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="Para el club">
+      <p class="site-footer__title">Para el club</p>
+      <ul>
+        <li><a href="/club/#socios">Gestión de socios</a></li>
+        <li><a href="/club/#material">Gestión de materiales</a></li>
+        <li><a href="/club/#actividades">Gestión de actividades</a></li>
+        <li><a href="/club/#comunicacion">Comunicación</a></li>
+        <li><a href="/club/#contabilidad">CRM de contabilidad</a></li>
+        <li><a href="/club/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="we'r club">
+      <p class="site-footer__title">we'r club</p>
+      <ul>
+        <li><a href="/precios/">Precios</a></li>
+        <li><a href="/alta/">Crear un club</a></li>
+        <li><a href="/entrar/">Entrar</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>© 2026 we'r club</span>
+    <a href="/legal/privacidad/">Privacidad</a>
+    <a href="/legal/condiciones/">Condiciones</a>
+  </div>
+</footer>
+<script src="/js/nav.js" defer></script>
+<!-- /partial:footer -->
+
+</body>
+</html>
