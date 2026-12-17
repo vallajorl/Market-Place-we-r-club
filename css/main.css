@@ -1106,6 +1106,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   letter-spacing: -0.02em;
   margin: 0 0 var(--s-3);
 }
+.p4c-section__title em { color: var(--c-orange); font-style: normal; }
 .p4c-section__lead {
   color: var(--c-mute);
   font-size: 1.0625rem;
