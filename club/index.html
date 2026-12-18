@@ -142,7 +142,6 @@
       <li><a href="#areas">Áreas</a></li>
       <li><a href="#carpeta">Carpeta del socio</a></li>
       <li><a href="#comunicacion">Comunicación</a></li>
-      <li><a href="#herramientas">Herramientas</a></li>
       <li><a href="#ajustes">Ajustes</a></li>
       <li><a href="#personalizacion">Personalización</a></li>
       <li><a href="#roles">Roles</a></li>
@@ -152,7 +151,7 @@
 
 <!-- CRM DE CONTABILIDAD: carrusel con panel, libro diario, ingresos, gastos, conciliación, cierre anual y estadísticas -->
 <section class="feat feat--teal feat--alt areas" id="contabilidad" data-areas>
-  <span class="areas__anchor" id="panel"></span><span class="areas__anchor" id="libro-diario"></span><span class="areas__anchor" id="ingresos"></span><span class="areas__anchor" id="gastos"></span><span class="areas__anchor" id="conciliacion"></span><span class="areas__anchor" id="cierre-anual"></span><span class="areas__anchor" id="estadisticas"></span>
+  <span class="areas__anchor" id="panel"></span><span class="areas__anchor" id="libro-diario"></span><span class="areas__anchor" id="ingresos"></span><span class="areas__anchor" id="gastos"></span><span class="areas__anchor" id="herramientas"></span><span class="areas__anchor" id="conciliacion"></span><span class="areas__anchor" id="cierre-anual"></span><span class="areas__anchor" id="estadisticas"></span>
   <div class="container">
     <div class="areas__head">
       <span class="feat__eyebrow">CRM de contabilidad</span>
@@ -163,6 +162,7 @@
       <button class="areas__tab" type="button" role="tab" id="conta-tab-libro-diario" aria-controls="conta-panel-libro-diario" aria-selected="false" tabindex="-1">Libro diario</button>
       <button class="areas__tab" type="button" role="tab" id="conta-tab-ingresos" aria-controls="conta-panel-ingresos" aria-selected="false" tabindex="-1">Ingresos</button>
       <button class="areas__tab" type="button" role="tab" id="conta-tab-gastos" aria-controls="conta-panel-gastos" aria-selected="false" tabindex="-1">Gastos</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-herramientas" aria-controls="conta-panel-herramientas" aria-selected="false" tabindex="-1">Herramientas</button>
       <button class="areas__tab" type="button" role="tab" id="conta-tab-conciliacion" aria-controls="conta-panel-conciliacion" aria-selected="false" tabindex="-1">Conciliación</button>
       <button class="areas__tab" type="button" role="tab" id="conta-tab-cierre-anual" aria-controls="conta-panel-cierre-anual" aria-selected="false" tabindex="-1">Cierre anual</button>
       <button class="areas__tab" type="button" role="tab" id="conta-tab-estadisticas" aria-controls="conta-panel-estadisticas" aria-selected="false" tabindex="-1">Estadísticas</button>
@@ -209,6 +209,16 @@
             <li>Filtro por mes y categoría.</li>
           </ul>
         </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-herramientas" aria-labelledby="conta-tab-herramientas" hidden>
+          <h3 class="areas__title">Lo que la tesorería usa de vez en cuando, <em>a mano</em>.</h3>
+          <p class="feat__lead">Cuotas, presupuesto, licencias federativas, subvenciones y donaciones en un solo sitio, y los informes que piden la asamblea y la gestoría listos para descargar.</p>
+          <ul class="feat__list">
+            <li>Planes de cuota y planes personalizados por socio.</li>
+            <li>Presupuesto por categoría y comparativa con lo real.</li>
+            <li>Licencias federativas, subvenciones y donaciones (modelo 182).</li>
+            <li>Cuentas para la asamblea, libro de movimientos y estado de cuotas en Excel.</li>
+          </ul>
+        </div>
         <div class="areas__panel" role="tabpanel" id="conta-panel-conciliacion" aria-labelledby="conta-tab-conciliacion" hidden>
           <h3 class="areas__title">El banco y la app, <em>siempre cuadrados</em>.</h3>
           <p class="feat__lead">Sube el extracto del banco y la app empareja cada línea con su cobro o su gasto. Lo que aprende, lo recuerda para la próxima vez.</p>
@@ -247,6 +257,7 @@
             <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-libro.jpg" alt="Libro diario del club con cada ingreso y gasto, su fecha, concepto, categoría e importe" width="2788" height="1780" loading="lazy"></div>
             <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-ingresos.jpg" alt="Ingresos del club con el total del año, la media mensual y cada movimiento por familia y categoría" width="2788" height="1780" loading="lazy"></div>
             <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-gastos.jpg" alt="Gastos del club con descripción, proveedor, categoría e importe" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-herramientas.jpg" alt="Herramientas de tesorería del CRM: cuotas, presupuesto, licencias, subvenciones, donaciones e informes para descargar" width="2788" height="1780" loading="lazy"></div>
             <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-conciliacion.jpg" alt="Conciliación bancaria: reglas aprendidas para categorizar gastos y alias de los socios que pagan" width="2788" height="1780" loading="lazy"></div>
             <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-cierre.jpg" alt="Cierre del ejercicio con las comprobaciones previas y el saldo final de cada cuenta" width="2788" height="1780" loading="lazy"></div>
             <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-estadisticas.jpg" alt="Estadísticas de merchandising: pedidos, unidades vendidas, cobrado, margen y gráficas por mes" width="2788" height="1780" loading="lazy"></div>
@@ -254,7 +265,7 @@
         </figure>
         <div class="areas__nav">
           <button class="areas__arrow" type="button" data-dir="-1" aria-label="Vista anterior"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="areas__dots" aria-hidden="true"><span class="areas__dot is-on"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span></div>
+          <div class="areas__dots" aria-hidden="true"><span class="areas__dot is-on"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span></div>
           <button class="areas__arrow" type="button" data-dir="1" aria-label="Vista siguiente"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>
       </div>
@@ -390,28 +401,9 @@
 
 
 
-<!-- HERRAMIENTAS -->
-<section class="feat feat--orange feat--alt" id="herramientas">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Herramientas</span>
-      <h2 class="feat__title">Lo que la tesorería usa de vez en cuando, a mano.</h2>
-      <p class="feat__lead">Presupuesto, licencias federativas, subvenciones y donaciones en un solo sitio, y los informes que piden la asamblea y la gestoría listos para descargar.</p>
-      <ul class="feat__list">
-        <li>Presupuesto por categoría y comparativa con lo real.</li>
-        <li>Licencias federativas, subvenciones y donaciones (modelo 182).</li>
-        <li>Cuentas para la asamblea, libro de movimientos y estado de cuotas.</li>
-        <li>Informes en CSV compatibles con Excel y cierre de ejercicio.</li>
-      </ul>
-    </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-herramientas.jpg" alt="Herramientas de tesorería del club: cuotas, presupuesto, licencias, subvenciones, donaciones e informes para descargar" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
 
 <!-- CONFIGURACIÓN: ajustes, personalización, roles -->
-<section class="p4c-section">
+<section class="p4c-section p4c-section--alt">
   <div class="container">
     <div class="p4c-section__head">
       <span class="p4c-section__eyebrow">Configuración</span>
