@@ -141,7 +141,6 @@
       <li><a href="#areas">Áreas</a></li>
       <li><a href="#carpeta">Carpeta del socio</a></li>
       <li><a href="#comunicacion">Comunicación</a></li>
-      <li><a href="#estadisticas">Estadísticas</a></li>
       <li><a href="#contabilidad">Contabilidad</a></li>
       <li><a href="#herramientas">Herramientas</a></li>
       <li><a href="#ajustes">Ajustes</a></li>
@@ -277,48 +276,122 @@
   </div>
 </section>
 
-<!-- ESTADÍSTICAS -->
-<section class="feat feat--cobalt" id="estadisticas">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Estadísticas</span>
-      <h2 class="feat__title">El pulso del club, de un vistazo.</h2>
-      <p class="feat__lead">Cada área del club tiene sus números: socios, actividades, material, merchandising y tesorería. La junta decide con datos y no con impresiones.</p>
-      <ul class="feat__list">
-        <li>Socios activos, altas y bajas por temporada.</li>
-        <li>Participación en salidas y uso del material.</li>
-        <li>Merchandising: pedidos, cobrado, margen y stock bajo.</li>
-        <li>Tesorería: ingresos y gastos mes a mes.</li>
-      </ul>
+
+<!-- CRM DE CONTABILIDAD: carrusel con panel, libro diario, ingresos, gastos, conciliación, cierre anual y estadísticas -->
+<section class="feat feat--teal areas" id="contabilidad" data-areas>
+  <span class="areas__anchor" id="panel"></span><span class="areas__anchor" id="libro-diario"></span><span class="areas__anchor" id="ingresos"></span><span class="areas__anchor" id="gastos"></span><span class="areas__anchor" id="conciliacion"></span><span class="areas__anchor" id="cierre-anual"></span><span class="areas__anchor" id="estadisticas"></span>
+  <div class="container">
+    <div class="areas__head">
+      <span class="feat__eyebrow">CRM de contabilidad</span>
+      <h2 class="feat__title">Las cuentas del club, <em>sin perseguir a nadie</em>.</h2>
     </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-estadisticas.jpg" alt="Estadísticas del merchandising del club: pedidos, unidades vendidas, cobrado, margen y gráficas por mes" width="2818" height="1780" loading="lazy"></figure>
+    <div class="areas__tabs" role="tablist" aria-label="Vistas de contabilidad">
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-panel" aria-controls="conta-panel-panel" aria-selected="true">Panel</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-libro-diario" aria-controls="conta-panel-libro-diario" aria-selected="false" tabindex="-1">Libro diario</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-ingresos" aria-controls="conta-panel-ingresos" aria-selected="false" tabindex="-1">Ingresos</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-gastos" aria-controls="conta-panel-gastos" aria-selected="false" tabindex="-1">Gastos</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-conciliacion" aria-controls="conta-panel-conciliacion" aria-selected="false" tabindex="-1">Conciliación</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-cierre-anual" aria-controls="conta-panel-cierre-anual" aria-selected="false" tabindex="-1">Cierre anual</button>
+      <button class="areas__tab" type="button" role="tab" id="conta-tab-estadisticas" aria-controls="conta-panel-estadisticas" aria-selected="false" tabindex="-1">Estadísticas</button>
+    </div>
+    <div class="feat__grid areas__grid">
+      <div class="feat__text areas__texts">
+        <div class="areas__panel" role="tabpanel" id="conta-panel-panel" aria-labelledby="conta-tab-panel">
+          <h3 class="areas__title">El panel de tesorería, <em>de un vistazo</em>.</h3>
+          <p class="feat__lead">Ingresos, gastos y resultado del ejercicio, con las gráficas mes a mes por categoría y los últimos movimientos del club.</p>
+          <ul class="feat__list">
+            <li>Ingresos, gastos y resultado del año.</li>
+            <li>Gráficas por mes y por categoría.</li>
+            <li>Comparativa con el ejercicio anterior.</li>
+            <li>Últimos movimientos filtrados por fechas.</li>
+          </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-libro-diario" aria-labelledby="conta-tab-libro-diario" hidden>
+          <h3 class="areas__title">Todos los movimientos, <em>en un solo libro</em>.</h3>
+          <p class="feat__lead">Cada cobro y cada gasto queda apuntado con su fecha, concepto y categoría. Sin hojas de cálculo paralelas.</p>
+          <ul class="feat__list">
+            <li>Ingresos y gastos en orden cronológico.</li>
+            <li>Búsqueda por concepto o categoría.</li>
+            <li>Filtro por año, tipo y categoría.</li>
+            <li>Exportación para la gestoría.</li>
+          </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-ingresos" aria-labelledby="conta-tab-ingresos" hidden>
+          <h3 class="areas__title">Cada euro que entra, <em>con su origen</em>.</h3>
+          <p class="feat__lead">Cuotas, actividades, alquiler de material, merchandising, licencias, subvenciones y donaciones, separados por familias.</p>
+          <ul class="feat__list">
+            <li>Total, número de movimientos y media mensual.</li>
+            <li>Cuotas con enlace de pago para cada socio.</li>
+            <li>Filtro por mes y por familia.</li>
+            <li>Recibo de cada cobro.</li>
+          </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-gastos" aria-labelledby="conta-tab-gastos" hidden>
+          <h3 class="areas__title">Los gastos, <em>aprobados por la junta</em>.</h3>
+          <p class="feat__lead">Los responsables apuntan el gasto con su proveedor y su justificante, y la tesorería lo aprueba o lo rechaza.</p>
+          <ul class="feat__list">
+            <li>Descripción, proveedor y categoría de cada gasto.</li>
+            <li>Aprobación o rechazo con un clic.</li>
+            <li>Gastos recurrentes que se apuntan solos.</li>
+            <li>Filtro por estado, mes y categoría.</li>
+          </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-conciliacion" aria-labelledby="conta-tab-conciliacion" hidden>
+          <h3 class="areas__title">El banco y la app, <em>siempre cuadrados</em>.</h3>
+          <p class="feat__lead">Sube el extracto del banco y la app empareja cada línea con su cobro o su gasto. Lo que aprende, lo recuerda para la próxima vez.</p>
+          <ul class="feat__list">
+            <li>Importación del extracto bancario en CSV.</li>
+            <li>Reglas que categorizan los gastos solas.</li>
+            <li>Alias para reconocer a cada socio que paga.</li>
+            <li>Aviso de lo que está en el banco y no en la app.</li>
+          </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-cierre-anual" aria-labelledby="conta-tab-cierre-anual" hidden>
+          <h3 class="areas__title">El cierre del año, <em>sin sorpresas</em>.</h3>
+          <p class="feat__lead">Antes de cerrar el ejercicio, la app comprueba que todo cuadra y muestra el saldo final de cada cuenta.</p>
+          <ul class="feat__list">
+            <li>Comprobaciones previas al cierre.</li>
+            <li>Saldo final de cada cuenta.</li>
+            <li>Aviso de los cargos impagados.</li>
+            <li>Al cerrar, el año queda en solo lectura.</li>
+          </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="conta-panel-estadisticas" aria-labelledby="conta-tab-estadisticas" hidden>
+          <h3 class="areas__title">La tesorería, <em>en gráficas</em>.</h3>
+          <p class="feat__lead">Ingresos y gastos mes a mes, resultado del ejercicio, morosidad y saldo de cada cuenta, para presentar las cuentas en la asamblea.</p>
+          <ul class="feat__list">
+            <li>Ingresos y gastos mes a mes.</li>
+            <li>Resultado del ejercicio.</li>
+            <li>Morosidad: importe y socios pendientes.</li>
+            <li>Saldo por cuenta bancaria.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="feat__visual feat__visual--wide areas__visual">
+        <figure class="shot-browser areas__shot">
+          <div class="areas__track">
+            <div class="areas__slide"><img src="/assets/app/conta-panel.jpg" alt="Panel de tesorería del CRM: ingresos, gastos y resultado del año, gráficas por mes y últimos movimientos" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-libro.jpg" alt="Libro diario del club con cada ingreso y gasto, su fecha, concepto, categoría e importe" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-ingresos.jpg" alt="Ingresos del club con el total del año, la media mensual y cada movimiento por familia y categoría" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-gastos.jpg" alt="Gastos del club con descripción, proveedor, categoría, estado de aprobación e importe" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-conciliacion.jpg" alt="Conciliación bancaria: reglas aprendidas para categorizar gastos y alias de los socios que pagan" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-cierre.jpg" alt="Cierre del ejercicio con las comprobaciones previas y el saldo final de cada cuenta" width="2788" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/conta-estadisticas.jpg" alt="Estadísticas de tesorería: ingresos y gastos por mes, resultado, morosidad y saldo por cuenta" width="2788" height="1780" loading="lazy"></div>
+          </div>
+        </figure>
+        <div class="areas__nav">
+          <button class="areas__arrow" type="button" data-dir="-1" aria-label="Vista anterior"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="areas__dots" aria-hidden="true"><span class="areas__dot is-on"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span></div>
+          <button class="areas__arrow" type="button" data-dir="1" aria-label="Vista siguiente"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- CONTABILIDAD -->
-<section class="feat feat--teal feat--alt feat--reverse" id="contabilidad">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">CRM de contabilidad</span>
-      <h2 class="feat__title">Las cuentas del club, sin perseguir a nadie.</h2>
-      <p class="feat__lead">La tesorería emite las cuotas de toda la temporada de una vez, cada socio recibe su enlace de pago y los cobros se ven en tiempo real.</p>
-      <ul class="feat__list">
-        <li>Cuotas anuales, trimestrales o puntuales con enlace de pago.</li>
-        <li>Cobros y pendientes en una sola pantalla, con justificante.</li>
-        <li>Conciliación con el banco.</li>
-        <li>Exportación a contabilidad.</li>
-      </ul>
-    </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-contabilidad.jpg" alt="Ingresos del club en el año, con el total, la media mensual y cada movimiento por familia y categoría" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
 
 <!-- HERRAMIENTAS -->
-<section class="feat feat--orange" id="herramientas">
+<section class="feat feat--orange feat--alt" id="herramientas">
   <div class="container feat__grid">
     <div class="feat__text">
       <span class="feat__eyebrow">Herramientas</span>
