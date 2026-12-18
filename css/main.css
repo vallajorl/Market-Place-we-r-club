@@ -1622,6 +1622,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   margin: 0 0 var(--s-3);
 }
 .legal__updated { color: var(--c-mute); font-size: var(--fs-small); margin: 0; }
+.legal--compact { padding-bottom: 0; }
 .legal__body {
   max-width: 760px;
   margin: 0 auto;
@@ -2293,10 +2294,10 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .section-cta { text-align: center; margin-top: var(--s-6); }
 
 /* ---------- "El día de la salida" ---------- */
-.field { background: var(--c-ink); color: #fff; padding: var(--s-9) 0; }
-.field .p4c-section__eyebrow { color: var(--c-orange); }
-.field .p4c-section__title { color: #fff; }
-.field .p4c-section__lead { color: #B8BEC7; }
+section.field { background: var(--c-ink); color: #fff; padding: var(--s-9) 0; }
+section.field .p4c-section__eyebrow { color: var(--c-orange); }
+section.field .p4c-section__title { color: #fff; }
+section.field .p4c-section__lead { color: #B8BEC7; }
 .field__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s-5); }
 .field__card { background: #16181D; border: 1px solid #23262D; border-radius: var(--r-xl); padding: var(--s-6); }
 .field__icon {
@@ -2448,4 +2449,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 }
 @media (prefers-reduced-motion: reduce) {
   .shot-phone { transition: none; }
+}
+
+/* En el móvil no se muestra el submenú de apartados: se baja para ver las secciones */
+@media (max-width: 720px) {
+  .product-subnav { display: none; }
 }
