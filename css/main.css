@@ -2508,7 +2508,9 @@ section.field .p4c-section__lead { color: #B8BEC7; }
 .areas__tab:hover { border-color: var(--c-teal); }
 .areas__tab[aria-selected="true"] { background: var(--c-teal); color: #fff; border-color: var(--c-teal); }
 .areas__tab:focus-visible, .areas__arrow:focus-visible { outline: 3px solid var(--c-orange); outline-offset: 2px; }
-.areas__grid { align-items: center; grid-template-columns: .8fr 1.2fr; }
+.areas__grid { align-items: center; grid-template-columns: 1.2fr .8fr; }
+.areas__visual { order: 1; }
+.areas__texts { order: 2; }
 .areas__title { font-size: 1.5rem; line-height: 1.2; font-weight: var(--fw-bold); margin: 0 0 var(--s-3); }
 .areas__title em { color: var(--c-orange); font-style: normal; }
 .areas__panel { animation: areas-in .35s ease; }
