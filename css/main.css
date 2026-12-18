@@ -2478,11 +2478,11 @@ section.field .p4c-section__lead { color: #B8BEC7; }
 .vert-hero__grid--mac { grid-template-columns: 1fr 1.1fr; }
 .shot-mac {
   width: 130%; margin: -6% 0 -8% -18%;
-  transform: perspective(2200px) rotateY(-7deg) rotateX(2deg);
+  transform: perspective(1800px) rotateY(-20deg) rotateX(5deg) rotateZ(.6deg);
   transform-origin: 40% 60%;
   transition: transform .9s cubic-bezier(.2, .8, .2, 1);
 }
-.shot-mac:hover { transform: perspective(2200px) rotateY(0deg) rotateX(0deg) scale(1.02); }
+.shot-mac:hover { transform: perspective(1800px) rotateY(0deg) rotateX(0deg) rotateZ(0deg) scale(1.03); }
 .shot-mac img { display: block; width: 100%; height: auto; }
 @media (max-width: 920px) {
   .vert-hero__grid--mac { grid-template-columns: 1fr; }
