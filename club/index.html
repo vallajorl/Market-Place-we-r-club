@@ -140,7 +140,6 @@
     <ul class="product-subnav__list">
       <li><a href="#contabilidad">Contabilidad</a></li>
       <li><a href="#areas">Áreas</a></li>
-      <li><a href="#carpeta">Carpeta del socio</a></li>
       <li><a href="#comunicacion">Comunicación</a></li>
       <li><a href="#ajustes">Ajustes</a></li>
       <li><a href="#personalizacion">Personalización</a></li>
@@ -360,41 +359,53 @@
   </div>
 </section>
 
-<!-- CARPETA DEL SOCIO -->
-<section class="feat feat--orange feat--alt" id="carpeta">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Carpeta del socio</span>
-      <h2 class="feat__title">Los papeles del club, en su sitio.</h2>
-      <p class="feat__lead">Actas, normativa, estatutos y circulares en carpetas que cada socio consulta desde su móvil. Y los papeles que el club pide a cada socio, con quién los ha entregado y cuáles caducan.</p>
-      <ul class="feat__list">
+<!-- COMUNICACIÓN: carrusel con avisos, chats y buzón, y la carpeta del socio -->
+<section class="feat feat--teal feat--alt areas" id="comunicacion" data-areas>
+  <span class="areas__anchor" id="avisos"></span><span class="areas__anchor" id="carpeta"></span>
+  <div class="container">
+    <div class="areas__head">
+      <span class="feat__eyebrow">Comunicación</span>
+      <h2 class="feat__title">Lo que el club cuenta, <em>en su sitio</em>.</h2>
+    </div>
+    <div class="areas__tabs" role="tablist" aria-label="Comunicación del club">
+      <button class="areas__tab" type="button" role="tab" id="com-tab-avisos" aria-controls="com-panel-avisos" aria-selected="true">Comunicación</button>
+      <button class="areas__tab" type="button" role="tab" id="com-tab-carpeta" aria-controls="com-panel-carpeta" aria-selected="false" tabindex="-1">Carpeta del socio</button>
+    </div>
+    <div class="feat__grid areas__grid">
+      <div class="feat__text areas__texts">
+        <div class="areas__panel" role="tabpanel" id="com-panel-avisos" aria-labelledby="com-tab-avisos">
+          <h3 class="areas__title">Adiós al grupo de <em>180 personas</em>.</h3>
+          <p class="feat__lead">Los avisos oficiales en el tablón, las conversaciones de cada salida en su chat y las consultas de los socios en el buzón de la junta.</p>
+          <ul class="feat__list">
+        <li>Tablón oficial con avisos de la junta y notificación en el móvil.</li>
+        <li>Un chat por actividad, solo con los inscritos.</li>
+        <li>Buzón del socio para escribir a la junta.</li>
+      </ul>
+        </div>
+        <div class="areas__panel" role="tabpanel" id="com-panel-carpeta" aria-labelledby="com-tab-carpeta" hidden>
+          <h3 class="areas__title">Los papeles del club, <em>siempre a mano</em>.</h3>
+          <p class="feat__lead">Actas, normativa, estatutos y circulares en carpetas que cada socio consulta desde su móvil. Y los papeles que el club pide a cada socio, con quién los ha entregado y cuáles caducan.</p>
+          <ul class="feat__list">
         <li>Carpetas con documentos y enlaces del club.</li>
         <li>Solicitud de documentos a los socios: DNI, seguro, autorizaciones…</li>
         <li>Cuántos los han entregado y cuáles están caducados.</li>
         <li>Cada socio los sube desde su propia carpeta.</li>
       </ul>
-    </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-carpeta.jpg" alt="Carpeta del socio abierta sobre la lista de socios: carpetas del club, documentos y papeles pedidos a los socios con cuántos los han entregado" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- COMUNICACIÓN -->
-<section class="feat feat--ink feat--reverse" id="comunicacion">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Comunicación</span>
-      <h2 class="feat__title">Adiós al grupo de 180 personas.</h2>
-      <p class="feat__lead">Los avisos oficiales en el tablón, las conversaciones de cada salida en su chat y las consultas de los socios en el buzón de la junta.</p>
-      <ul class="feat__list">
-        <li>Tablón oficial con avisos de la junta y notificación en el móvil.</li>
-        <li>Un chat por actividad, solo con los inscritos.</li>
-        <li>Buzón del socio para escribir a la junta.</li>
-      </ul>
-    </div>
-<div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-comunicacion.jpg" alt="Avisos del club enviados a los socios, con su estado de lectura" width="2818" height="1780" loading="lazy"></figure>
+        </div>
+      </div>
+      <div class="feat__visual feat__visual--wide areas__visual">
+        <figure class="shot-browser areas__shot">
+          <div class="areas__track">
+            <div class="areas__slide"><img src="/assets/app/club-comunicacion.jpg" alt="Avisos del club enviados a los socios, con su estado de lectura" width="2818" height="1780" loading="lazy"></div>
+            <div class="areas__slide" aria-hidden="true"><img src="/assets/app/club-carpeta.jpg" alt="Carpeta del socio abierta sobre la lista de socios: carpetas del club, documentos y papeles pedidos a los socios con cuántos los han entregado" width="2818" height="1780" loading="lazy"></div>
+          </div>
+        </figure>
+        <div class="areas__nav">
+          <button class="areas__arrow" type="button" data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="areas__dots" aria-hidden="true"><span class="areas__dot is-on"></span><span class="areas__dot"></span></div>
+          <button class="areas__arrow" type="button" data-dir="1" aria-label="Siguiente"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -403,7 +414,7 @@
 
 
 <!-- CONFIGURACIÓN: ajustes, personalización, roles -->
-<section class="p4c-section p4c-section--alt">
+<section class="p4c-section">
   <div class="container">
     <div class="p4c-section__head">
       <span class="p4c-section__eyebrow">Configuración</span>
@@ -447,7 +458,7 @@
 
 
 
-<section class="p4c-section">
+<section class="p4c-section p4c-section--alt">
   <div class="container">
     <div class="extras extras--1">
       <article class="module">
