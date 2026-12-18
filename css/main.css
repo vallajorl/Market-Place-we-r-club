@@ -719,6 +719,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .feat--ink    .feat__list li::before { background-color: var(--c-ink); }
 .feat--cobalt .feat__list li::before { background-color: var(--c-action); }
 .feat .feat__list--blue li::before { background-color: var(--c-action); }
+.feat .feat__list--orange li::before { background-color: var(--c-orange); }
 
 /* Visual: app shot (replica of real app screens) */
 .appshot {
