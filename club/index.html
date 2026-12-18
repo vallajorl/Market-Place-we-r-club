@@ -138,11 +138,7 @@
 <nav class="product-subnav" aria-label="Funcionalidades para el club">
   <div class="container product-subnav__inner">
     <ul class="product-subnav__list">
-      <li><a href="#socios">Socios</a></li>
-      <li><a href="#material">Material</a></li>
-      <li><a href="#actividades">Actividades</a></li>
-      <li><a href="#merchandising">Merchandising</a></li>
-      <li><a href="#escuela">Escuela</a></li>
+      <li><a href="#areas">Áreas</a></li>
       <li><a href="#carpeta">Carpeta del socio</a></li>
       <li><a href="#comunicacion">Comunicación</a></li>
       <li><a href="#estadisticas">Estadísticas</a></li>
@@ -155,101 +151,89 @@
   </div>
 </nav>
 
-<!-- GESTIÓN DE SOCIOS -->
-<section class="feat feat--teal feat--alt feat--reverse" id="socios">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Gestión de socios</span>
-      <h2 class="feat__title">La BBDD de socios, <em>siempre al día</em>.</h2>
-      <p class="feat__lead">Altas, categorías y estado de cuota en tiempo real. La junta ve quién está al día, quién falta y quién necesita un empujón.</p>
-      <ul class="feat__list">
+<!-- GESTIÓN DE ÁREAS: carrusel con socios, material, actividades, merchandising y Escuela -->
+<section class="feat feat--teal feat--alt areas" id="areas" data-areas>
+  <span class="areas__anchor" id="socios"></span><span class="areas__anchor" id="material"></span><span class="areas__anchor" id="actividades"></span><span class="areas__anchor" id="merchandising"></span><span class="areas__anchor" id="escuela"></span>
+  <div class="container">
+    <div class="areas__head">
+      <span class="feat__eyebrow">Gestión de áreas</span>
+      <h2 class="feat__title">Toda la gestión de áreas, <em>también desde el CRM</em>.</h2>
+    </div>
+    <div class="areas__tabs" role="tablist" aria-label="Áreas del club">
+      <button class="areas__tab" type="button" role="tab" id="areas-tab-socios" aria-controls="areas-panel-socios" aria-selected="true" data-i="0">Socios</button>
+      <button class="areas__tab" type="button" role="tab" id="areas-tab-material" aria-controls="areas-panel-material" aria-selected="false" tabindex="-1" data-i="1">Material</button>
+      <button class="areas__tab" type="button" role="tab" id="areas-tab-actividades" aria-controls="areas-panel-actividades" aria-selected="false" tabindex="-1" data-i="2">Actividades</button>
+      <button class="areas__tab" type="button" role="tab" id="areas-tab-merchandising" aria-controls="areas-panel-merchandising" aria-selected="false" tabindex="-1" data-i="3">Merchandising</button>
+      <button class="areas__tab" type="button" role="tab" id="areas-tab-escuela" aria-controls="areas-panel-escuela" aria-selected="false" tabindex="-1" data-i="4">Escuela</button>
+    </div>
+    <div class="feat__grid areas__grid">
+      <div class="feat__text areas__texts">
+        <div class="areas__panel" role="tabpanel" id="areas-panel-socios" aria-labelledby="areas-tab-socios">
+          <h3 class="areas__title">La BBDD de socios, <em>siempre al día</em>.</h3>
+          <p class="feat__lead">Altas, categorías y estado de cuota en tiempo real. La junta ve quién está al día, quién falta y quién necesita un empujón.</p>
+          <ul class="feat__list">
         <li>Alta e invitación de socios con enlace único.</li>
         <li>Importación desde vuestro Excel actual.</li>
         <li>Categorías de socios.</li>
         <li>Historial de salidas, asistencias y pagos de cada socio.</li>
         <li>Exportación a CSV o Excel en cualquier momento.</li>
       </ul>
-    </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-socios.jpg" alt="Socios del club en fichas, con hueco para la foto de cada uno, su número y su rol" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- GESTIÓN DE MATERIALES -->
-<section class="feat feat--orange" id="material">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Gestión de materiales</span>
-      <h2 class="feat__title">Cada pieza, con nombre, fecha y caducidad.</h2>
-      <p class="feat__lead">Imprime el QR y pégalo en cada arnés, casco o cuerda. Desde ahí el club sabe quién lo tiene, hasta cuándo, en qué estado volvió y cuándo caduca el EPI.</p>
-      <ul class="feat__list">
+        </div>
+        <div class="areas__panel" role="tabpanel" id="areas-panel-material" aria-labelledby="areas-tab-material" hidden>
+          <h3 class="areas__title">Cada pieza, con nombre, fecha y caducidad.</h3>
+          <p class="feat__lead">Imprime el QR y pégalo en cada arnés, casco o cuerda. Desde ahí el club sabe quién lo tiene, hasta cuándo, en qué estado volvió y cuándo caduca el EPI.</p>
+          <ul class="feat__list">
         <li>Inventario con foto, código, categoría y estado.</li>
         <li>Préstamo con fecha de devolución y aviso automático al socio.</li>
         <li>Caducidad de EPI con alerta 30 días antes.</li>
         <li>Historial completo: quién lo tuvo, cuándo y en qué estado volvió.</li>
       </ul>
-    </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-material.jpg" alt="Inventario de material del club en fichas pequeñas, con foto, precio por día y estado de cada pieza" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- GESTIÓN DE ACTIVIDADES -->
-<section class="feat feat--cobalt feat--alt feat--reverse" id="actividades">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Gestión de actividades</span>
-      <h2 class="feat__title">Una salida montada en un minuto.</h2>
-      <p class="feat__lead">El monitor crea la salida con cupo, nivel y material. Los socios se apuntan solos, los coches se reparten y la asistencia queda registrada.</p>
-      <ul class="feat__list">
+        </div>
+        <div class="areas__panel" role="tabpanel" id="areas-panel-actividades" aria-labelledby="areas-tab-actividades" hidden>
+          <h3 class="areas__title">Una salida montada en un minuto.</h3>
+          <p class="feat__lead">El monitor crea la salida con cupo, nivel y material. Los socios se apuntan solos, los coches se reparten y la asistencia queda registrada.</p>
+          <ul class="feat__list">
         <li>Alta de salida con cupo, nivel exigido y material requerido.</li>
         <li>Inscritos y lista de espera en tiempo real.</li>
         <li>Coche compartido con reparto automático de gastos.</li>
         <li>Lista de asistencia al terminar, que suma al historial del socio.</li>
       </ul>
-    </div>
-    <div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-actividades.jpg" alt="Programa de actividades del club con la ficha de Ascensión invernal al Peñalara abierta en el panel lateral: foto, fecha, nivel, descripción y punto de encuentro" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- GESTIÓN DE MERCHANDISING -->
-<section class="feat feat--orange" id="merchandising">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Gestión de merchandising</span>
-      <h2 class="feat__title">La tienda del club, sin hojas de pedido.</h2>
-      <p class="feat__lead">Sube los productos, abre los encargos y reparte. El club ve qué hay que pedir, qué está pagado y qué falta por recoger.</p>
-      <ul class="feat__list">
+        </div>
+        <div class="areas__panel" role="tabpanel" id="areas-panel-merchandising" aria-labelledby="areas-tab-merchandising" hidden>
+          <h3 class="areas__title">La tienda del club, sin hojas de pedido.</h3>
+          <p class="feat__lead">Sube los productos, abre los encargos y reparte. El club ve qué hay que pedir, qué está pagado y qué falta por recoger.</p>
+          <ul class="feat__list">
         <li>Productos con foto, tallas, precio y stock.</li>
         <li>Encargos y pagos de los socios en un solo listado.</li>
         <li>Control de recogidas.</li>
       </ul>
-    </div>
-<div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-merch.jpg" alt="Catálogo de merchandising del club en fichas pequeñas, con foto, precio y stock de cada producto" width="2818" height="1780" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ESCUELA -->
-<section class="feat feat--teal feat--alt feat--reverse" id="escuela">
-  <div class="container feat__grid">
-    <div class="feat__text">
-      <span class="feat__eyebrow">Escuela</span>
-      <h2 class="feat__title">La formación del club, organizada.</h2>
-      <p class="feat__lead">Cursos de iniciación y perfeccionamiento con sus plazas, sus sesiones y su certificado. Lo que aprende cada socio queda en su ficha.</p>
-      <ul class="feat__list">
+        </div>
+        <div class="areas__panel" role="tabpanel" id="areas-panel-escuela" aria-labelledby="areas-tab-escuela" hidden>
+          <h3 class="areas__title">La formación del club, organizada.</h3>
+          <p class="feat__lead">Cursos de iniciación y perfeccionamiento con sus plazas, sus sesiones y su certificado. Lo que aprende cada socio queda en su ficha.</p>
+          <ul class="feat__list">
         <li>Cursos con plazas, fechas y sesiones.</li>
         <li>Asistencia por sesión.</li>
         <li>Certificado al terminar, que aparece en las acreditaciones del socio.</li>
       </ul>
-    </div>
-<div class="feat__visual feat__visual--wide">
-      <figure class="shot-browser"><img src="/assets/app/club-escuela.jpg" alt="Escuela del club: disciplinas con sus niveles, competencias y socios con nivel" width="2818" height="1780" loading="lazy"></figure>
+        </div>
+      </div>
+      <div class="feat__visual feat__visual--wide areas__visual">
+        <figure class="shot-browser areas__shot">
+          <div class="areas__track">
+            <div class="areas__slide" data-i="0"><img src="/assets/app/club-socios.jpg" alt="Socios del club en fichas, con hueco para la foto de cada uno, su número y su rol" width="2818" height="1780" loading="lazy"></div>
+            <div class="areas__slide" data-i="1" aria-hidden="true"><img src="/assets/app/club-material.jpg" alt="Inventario de material del club en fichas pequeñas, con foto, precio por día y estado de cada pieza" width="2818" height="1780" loading="lazy"></div>
+            <div class="areas__slide" data-i="2" aria-hidden="true"><img src="/assets/app/club-actividades.jpg" alt="Programa de actividades del club con la ficha de Ascensión invernal al Peñalara abierta en el panel lateral: foto, fecha, nivel, descripción y punto de encuentro" width="2818" height="1780" loading="lazy"></div>
+            <div class="areas__slide" data-i="3" aria-hidden="true"><img src="/assets/app/club-merch.jpg" alt="Catálogo de merchandising del club en fichas pequeñas, con foto, precio y stock de cada producto" width="2818" height="1780" loading="lazy"></div>
+            <div class="areas__slide" data-i="4" aria-hidden="true"><img src="/assets/app/club-escuela.jpg" alt="Escuela del club: disciplinas con sus niveles, competencias y socios con nivel" width="2818" height="1780" loading="lazy"></div>
+          </div>
+        </figure>
+        <div class="areas__nav">
+          <button class="areas__arrow" type="button" data-dir="-1" aria-label="Área anterior"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="areas__dots" aria-hidden="true"><span class="areas__dot is-on"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span><span class="areas__dot"></span></div>
+          <button class="areas__arrow" type="button" data-dir="1" aria-label="Área siguiente"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -491,6 +475,7 @@
   </div>
 </footer>
 <script src="/js/nav.js" defer></script>
+<script src="/js/areas.js" defer></script>
 <!-- /partial:footer -->
 
 </body>

@@ -2489,3 +2489,52 @@ section.field .p4c-section__lead { color: #B8BEC7; }
   .shot-mac { width: 116%; max-width: 760px; margin: -4% -8% -6%; }
 }
 @media (prefers-reduced-motion: reduce) { .shot-mac { transition: none; } }
+
+/* ---------- Gestión de áreas (carrusel de Para el club) ---------- */
+.areas { position: relative; }
+.areas__anchor { position: absolute; top: 0; }
+.areas__head { text-align: center; max-width: 760px; margin: 0 auto var(--s-5); }
+.areas__tabs {
+  display: flex; justify-content: center; gap: 8px; flex-wrap: nowrap;
+  margin: 0 auto var(--s-6); overflow-x: auto; scrollbar-width: none; padding: 4px;
+}
+.areas__tabs::-webkit-scrollbar { display: none; }
+.areas__tab {
+  flex: none; font: inherit; font-weight: var(--fw-bold); font-size: .95rem;
+  padding: 10px 18px; border-radius: 999px; cursor: pointer;
+  background: #fff; color: var(--c-ink); border: 1px solid rgba(0,0,0,.12);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.areas__tab:hover { border-color: var(--c-teal); }
+.areas__tab[aria-selected="true"] { background: var(--c-teal); color: #fff; border-color: var(--c-teal); }
+.areas__tab:focus-visible, .areas__arrow:focus-visible { outline: 3px solid var(--c-orange); outline-offset: 2px; }
+.areas__grid { align-items: center; grid-template-columns: .8fr 1.2fr; }
+.areas__title { font-size: 1.5rem; line-height: 1.2; font-weight: var(--fw-bold); margin: 0 0 var(--s-3); }
+.areas__title em { color: var(--c-orange); font-style: normal; }
+.areas__panel { animation: areas-in .35s ease; }
+@keyframes areas-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.areas__shot { overflow: hidden; }
+.areas__track { display: flex; transition: transform .55s cubic-bezier(.2, .8, .2, 1); }
+.areas__slide { flex: 0 0 100%; }
+.areas__slide img { display: block; width: 100%; height: auto; }
+.areas__nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: var(--s-4); }
+.areas__arrow {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+  background: #fff; color: var(--c-ink); border: 1px solid rgba(0,0,0,.12);
+}
+.areas__arrow:hover { border-color: var(--c-teal); color: var(--c-teal); }
+.areas__dots { display: flex; gap: 8px; }
+.areas__dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(0,0,0,.18); transition: width .25s, background .25s; }
+.areas__dot.is-on { width: 22px; border-radius: 4px; background: var(--c-teal); }
+@media (max-width: 920px) {
+  .areas__grid { grid-template-columns: 1fr; }
+  .areas__visual { order: 1; }
+  .areas__texts { order: 2; }
+  .areas__tabs { justify-content: flex-start; margin-left: calc(-1 * var(--s-4)); margin-right: calc(-1 * var(--s-4)); padding-left: var(--s-4); padding-right: var(--s-4); }
+}
+@media (prefers-reduced-motion: reduce) { .areas__track, .areas__panel { transition: none; animation: none; } }
+/* Todas las descripciones ocupan la misma celda: al cambiar de área el
+   bloque no cambia de alto ni mueve la página. */
+.areas__texts { display: grid; }
+.areas__panel { grid-area: 1 / 1; }
+.areas__panel[hidden] { display: block; visibility: hidden; animation: none; }
