@@ -35,13 +35,67 @@
     <a href="/" class="nav__logo" aria-label="we'r club, ir al inicio"></a>
     <nav class="nav__menu" id="nav-menu" aria-label="Principal">
       <ul class="nav__links">
-        <li><a href="/producto/">Producto</a></li>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li class="nav__item" data-section="/socio/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-socio">
+            Para el socio
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--cols" id="drop-socio">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/socio/#avisos"><b>Avisos del club</b><span>El tablón oficial de la junta</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#notificaciones"><b>Notificaciones</b><span>Lo importante, en el móvil</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#material"><b>Alquiler de material</b><span>Reserva, recoge con QR y devuelve</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#actividades"><b>Inscripción a actividades</b><span>Salidas, cursos y coche compartido</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#merchandising"><b>Compra de merchandising</b><span>La equipación del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carpeta"><b>Carpeta del socio</b><span>Tus documentos del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#recibos"><b>Mis recibos</b><span>Cuotas y compras, con justificante</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carnet"><b>Carnet de socio</b><span>Digital, con acreditaciones</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#hitos"><b>Mis hitos y acreditaciones</b><span>Tu progreso y los cursos de la Escuela</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#perfil"><b>Mi perfil</b><span>Tus datos y preferencias</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/socio/">Ver todo lo que tiene el socio →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/dia-a-dia/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-dia">
+            Día a día
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-dia">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/dia-a-dia/#material"><b>Responsable de material</b><span>Préstamos y devoluciones con QR</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#salidas"><b>Encargado de actividades</b><span>Inscritos y asistencia en la salida</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#merchandising"><b>Responsable de merchandising</b><span>Pedidos y pagos de la tienda</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#socios"><b>Encargado de socios</b><span>Altas, licencias y roles</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#escuela"><b>Responsable de la Escuela</b><span>Disciplinas, niveles y cursos</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#junta"><b>Junta</b><span>Avisos y quién los ha leído</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#tesoreria"><b>Tesorería</b><span>Recibos del club, en orden</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#administrador"><b>Panel de administrador</b><span>Ajustes, colores y permisos</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/dia-a-dia/">Ver la gestión del día a día →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/club/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-club">
+            Para el club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-club">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/club/#contabilidad"><b>CRM de contabilidad</b><span>Ingresos, gastos, conciliación y estadísticas</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#areas"><b>Gestión de áreas</b><span>Socios, material, actividades, merchandising y escuela</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#comunicacion"><b>Comunicación</b><span>Tablón, chats, buzón y carpeta del socio</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#configuracion"><b>Configuración</b><span>Ajustes, personalización, roles y permisos</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/club/">Ver todo lo que tiene el club →</a>
+          </div>
+        </li>
         <li><a href="/precios/">Precios</a></li>
         <li><a href="/contacto/">Contacto</a></li>
       </ul>
       <div class="nav__actions">
         <a href="/entrar/" class="nav__login">Entrar</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
         <a href="/alta/" class="btn btn--primary">Prueba gratis</a>
       </div>
     </nav>
@@ -87,18 +141,8 @@
           <input type="text" id="f-club-name" name="club_name" required placeholder="Club de Montaña Ejemplo" autocomplete="organization">
         </div>
 
+        <input type="hidden" name="club_type" value="montana">
         <div class="alta__field-row">
-          <div class="field">
-            <label for="f-club-type">Tipo <span aria-hidden="true" style="color:var(--c-orange)">*</span></label>
-            <select id="f-club-type" name="club_type" required>
-              <option value="">Elige...</option>
-              <option value="montana">Montaña y naturaleza</option>
-              <option value="deportivo">Deportivo</option>
-              <option value="cultural">Peña y cultural</option>
-              <option value="vecinal">Vecinal</option>
-              <option value="otro">Otro</option>
-            </select>
-          </div>
           <div class="field">
             <label for="f-club-size">Número aproximado de socios <span aria-hidden="true" style="color:var(--c-orange)">*</span></label>
             <select id="f-club-size" name="club_size" required>
@@ -109,11 +153,10 @@
               <option value="l">Más de 150</option>
             </select>
           </div>
-        </div>
-
-        <div class="field">
-          <label for="f-club-city">Localidad</label>
-          <input type="text" id="f-club-city" name="club_city" placeholder="Cangas del Narcea" autocomplete="address-level2">
+          <div class="field">
+            <label for="f-club-city">Localidad</label>
+            <input type="text" id="f-club-city" name="club_city" placeholder="Cangas del Narcea" autocomplete="address-level2">
+          </div>
         </div>
       </div>
 
@@ -123,7 +166,7 @@
         <div class="alta__field-row">
           <div class="field">
             <label for="f-name">Nombre y apellidos <span aria-hidden="true" style="color:var(--c-orange)">*</span></label>
-            <input type="text" id="f-name" name="name" required placeholder="Jorge Valla" autocomplete="name">
+            <input type="text" id="f-name" name="name" required placeholder="Lucía Serrano" autocomplete="name">
           </div>
           <div class="field">
             <label for="f-role">Cargo en el club <span aria-hidden="true" style="color:var(--c-orange)">*</span></label>
@@ -140,7 +183,7 @@
 
         <div class="field">
           <label for="f-email">Email <span aria-hidden="true" style="color:var(--c-orange)">*</span></label>
-          <input type="email" id="f-email" name="email" required placeholder="jorge@tuclub.es" autocomplete="email">
+          <input type="email" id="f-email" name="email" required placeholder="lucia@tuclub.es" autocomplete="email">
           <p class="field__hint">Te mandamos aquí el enlace para entrar al club. Nada de spam.</p>
         </div>
 
@@ -156,11 +199,13 @@
         <div class="field">
           <label for="f-plan">Empieza con el plan…</label>
           <select id="f-plan" name="plan">
-            <option value="pena">Peña · hasta 30 socios</option>
-            <option value="club" selected>Club · hasta 150 socios (recomendado)</option>
-            <option value="federacion">Federación · hablamos antes</option>
+            <option value="free">Free · hasta 25 socios, gratis</option>
+            <option value="pro50">Pro 50 · hasta 50 socios</option>
+            <option value="pro100" selected>Pro 100 · hasta 100 socios (recomendado)</option>
+            <option value="pro200">Pro 200 · hasta 200 socios</option>
+            <option value="premium">Premium · socios sin límite</option>
           </select>
-          <p class="field__hint">Puedes cambiar de plan cuando quieras. Los 30 días de prueba son iguales para todos.</p>
+          <p class="field__hint">Puedes cambiar de plan cuando quieras. Todos los clubs empiezan con 30 días de prueba con todos los módulos.</p>
         </div>
 
         <div class="field field--check">
@@ -186,36 +231,65 @@
   <div class="container site-footer__grid">
     <div class="site-footer__brand">
       <a href="/" class="nav__logo site-footer__logo" aria-label="we'r club, ir al inicio"></a>
-      <p>La app de tu club: socios, material, actividades y avisos en un solo sitio.</p>
+      <p>La app de tu club de montaña: socios, material, salidas y avisos en un solo sitio.</p>
+      <div class="site-footer__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      </div>
+      <div class="store-badges" aria-label="Disponible en iOS y Android">
+        <span class="store-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.73c-.02-2.33 1.9-3.45 1.99-3.5-1.09-1.59-2.78-1.8-3.38-1.83-1.43-.15-2.8.85-3.53.85-.74 0-1.85-.83-3.05-.8-1.56.02-3.01.91-3.81 2.31-1.64 2.84-.42 7.03 1.17 9.33.78 1.13 1.7 2.39 2.91 2.35 1.17-.05 1.61-.75 3.02-.75 1.41 0 1.81.75 3.04.73 1.26-.02 2.05-1.14 2.81-2.28.89-1.3 1.25-2.57 1.27-2.63-.03-.01-2.43-.93-2.45-3.69zM14.05 5.88c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.39-.6.69-1.12 1.79-.98 2.85 1.04.08 2.1-.53 2.74-1.3z"/></svg><span class="store-badge__text"><small>Disponible en</small><b>iOS</b></span></span>
+        <span class="store-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.87 3.22A11.4 11.4 0 0 0 12 8.12c-1.79 0-3.47.38-4.91 1.02L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48C3.3 11.15 1.2 14.25 1 17.88h22c-.2-3.63-2.3-6.73-5.4-8.4zM7 15.25a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg><span class="store-badge__text"><small>Disponible en</small><b>Android</b></span></span>
+      </div>
     </div>
-    <nav class="site-footer__col" aria-label="Producto">
-      <p class="site-footer__title">Producto</p>
+    <nav class="site-footer__col" aria-label="Para el socio">
+      <p class="site-footer__title">Para el socio</p>
       <ul>
-        <li><a href="/producto/#socios">Socios</a></li>
-        <li><a href="/producto/#material">Material</a></li>
-        <li><a href="/producto/#actividades">Actividades</a></li>
-        <li><a href="/producto/#comunidad">Comunidad</a></li>
-        <li><a href="/producto/#merchandising">Merchandising</a></li>
-        <li><a href="/producto/#escuela">Escuela</a></li>
+        <li><a href="/socio/#avisos">Avisos y notificaciones</a></li>
+        <li><a href="/socio/#material">Alquiler de material</a></li>
+        <li><a href="/socio/#actividades">Inscripción a actividades</a></li>
+        <li><a href="/socio/#carnet">Carnet de socio</a></li>
+        <li><a href="/socio/#recibos">Mis recibos</a></li>
+        <li><a href="/socio/">Ver todo</a></li>
       </ul>
     </nav>
-    <nav class="site-footer__col" aria-label="Clubs">
-      <p class="site-footer__title">Clubs</p>
+    <nav class="site-footer__col" aria-label="Gestión del día a día">
+      <p class="site-footer__title">Día a día</p>
       <ul>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li><a href="/dia-a-dia/#material">Responsable de material</a></li>
+        <li><a href="/dia-a-dia/#salidas">Encargado de actividades</a></li>
+        <li><a href="/dia-a-dia/#merchandising">Responsable de merchandising</a></li>
+        <li><a href="/dia-a-dia/#socios">Encargado de socios</a></li>
+        <li><a href="/dia-a-dia/#escuela">Responsable de la Escuela</a></li>
+        <li><a href="/dia-a-dia/#junta">Junta</a></li>
+        <li><a href="/dia-a-dia/#tesoreria">Tesorería</a></li>
+        <li><a href="/dia-a-dia/#administrador">Panel de administrador</a></li>
+        <li><a href="/dia-a-dia/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="Para el club">
+      <p class="site-footer__title">Para el club</p>
+      <ul>
+        <li><a href="/club/#contabilidad">CRM de contabilidad</a></li>
+        <li><a href="/club/#areas">Gestión de áreas</a></li>
+        <li><a href="/club/#comunicacion">Comunicación y carpeta</a></li>
+        <li><a href="/club/#configuracion">Configuración del club</a></li>
+        <li><a href="/club/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="we'r club">
+      <p class="site-footer__title">we'r club</p>
+      <ul>
         <li><a href="/precios/">Precios</a></li>
         <li><a href="/alta/">Crear un club</a></li>
         <li><a href="/entrar/">Entrar</a></li>
-      </ul>
-    </nav>
-    <nav class="site-footer__col" aria-label="Ayuda y legal">
-      <p class="site-footer__title">Ayuda</p>
-      <ul>
         <li><a href="/contacto/">Contacto</a></li>
-        <li><a href="/legal/privacidad/">Privacidad</a></li>
-        <li><a href="/legal/condiciones/">Condiciones</a></li>
       </ul>
     </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>© 2026 we'r club</span>
+    <a href="/legal/privacidad/">Privacidad</a>
+    <a href="/legal/condiciones/">Condiciones</a>
   </div>
 </footer>
 <script src="/js/nav.js" defer></script>

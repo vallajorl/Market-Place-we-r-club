@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Precios — we'r club</title>
-  <meta name="description" content="Tres planes para que cada club encuentre el suyo: peñas de amigos, clubs establecidos y federaciones. Precios de lanzamiento por confirmar en 2026.">
+  <meta name="description" content="Tres planes según el tamaño de tu club de montaña: pequeño, establecido o grande con varias secciones. Precios de lanzamiento por confirmar en 2026.">
 <!-- partial:head -->
   <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
@@ -34,13 +34,67 @@
     <a href="/" class="nav__logo" aria-label="we'r club, ir al inicio"></a>
     <nav class="nav__menu" id="nav-menu" aria-label="Principal">
       <ul class="nav__links">
-        <li><a href="/producto/">Producto</a></li>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li class="nav__item" data-section="/socio/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-socio">
+            Para el socio
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop nav__drop--cols" id="drop-socio">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/socio/#avisos"><b>Avisos del club</b><span>El tablón oficial de la junta</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#notificaciones"><b>Notificaciones</b><span>Lo importante, en el móvil</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#material"><b>Alquiler de material</b><span>Reserva, recoge con QR y devuelve</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#actividades"><b>Inscripción a actividades</b><span>Salidas, cursos y coche compartido</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#merchandising"><b>Compra de merchandising</b><span>La equipación del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carpeta"><b>Carpeta del socio</b><span>Tus documentos del club</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#recibos"><b>Mis recibos</b><span>Cuotas y compras, con justificante</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#carnet"><b>Carnet de socio</b><span>Digital, con acreditaciones</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#hitos"><b>Mis hitos y acreditaciones</b><span>Tu progreso y los cursos de la Escuela</span></a></li>
+              <li><a class="nav__drop-link" href="/socio/#perfil"><b>Mi perfil</b><span>Tus datos y preferencias</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/socio/">Ver todo lo que tiene el socio →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/dia-a-dia/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-dia">
+            Día a día
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-dia">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/dia-a-dia/#material"><b>Responsable de material</b><span>Préstamos y devoluciones con QR</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#salidas"><b>Encargado de actividades</b><span>Inscritos y asistencia en la salida</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#merchandising"><b>Responsable de merchandising</b><span>Pedidos y pagos de la tienda</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#socios"><b>Encargado de socios</b><span>Altas, licencias y roles</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#escuela"><b>Responsable de la Escuela</b><span>Disciplinas, niveles y cursos</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#junta"><b>Junta</b><span>Avisos y quién los ha leído</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#tesoreria"><b>Tesorería</b><span>Recibos del club, en orden</span></a></li>
+              <li><a class="nav__drop-link" href="/dia-a-dia/#administrador"><b>Panel de administrador</b><span>Ajustes, colores y permisos</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/dia-a-dia/">Ver la gestión del día a día →</a>
+          </div>
+        </li>
+        <li class="nav__item" data-section="/club/">
+          <button class="nav__drop-btn" type="button" aria-expanded="false" aria-controls="drop-club">
+            Para el club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav__drop" id="drop-club">
+            <ul class="nav__drop-list">
+              <li><a class="nav__drop-link" href="/club/#contabilidad"><b>CRM de contabilidad</b><span>Ingresos, gastos, conciliación y estadísticas</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#areas"><b>Gestión de áreas</b><span>Socios, material, actividades, merchandising y escuela</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#comunicacion"><b>Comunicación</b><span>Tablón, chats, buzón y carpeta del socio</span></a></li>
+              <li><a class="nav__drop-link" href="/club/#configuracion"><b>Configuración</b><span>Ajustes, personalización, roles y permisos</span></a></li>
+            </ul>
+            <a class="nav__drop-all" href="/club/">Ver todo lo que tiene el club →</a>
+          </div>
+        </li>
         <li><a href="/precios/" aria-current="page">Precios</a></li>
         <li><a href="/contacto/">Contacto</a></li>
       </ul>
       <div class="nav__actions">
         <a href="/entrar/" class="nav__login">Entrar</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
         <a href="/alta/" class="btn btn--primary">Prueba gratis</a>
       </div>
     </nav>
@@ -55,78 +109,103 @@
 
 <section class="prc-hero">
   <div class="container">
-    <span class="chip">Precios de lanzamiento próximamente</span>
-    <h1 class="prc-hero__title">Un plan para cada<br>tipo de <em>club</em>.</h1>
-    <p class="prc-hero__lead">Elige según cuántos sois y qué necesitáis. Todos arrancan con 30 días gratis y sin tarjeta.</p>
+    <span class="chip">30 días de prueba con todo incluido</span>
+    <h1 class="prc-hero__title">Un plan según cuántos<br>socios tiene tu <em>club</em>.</h1>
+    <p class="prc-hero__lead">Empieza gratis o elige un plan Pro según el tamaño del club. Todos arrancan con 30 días de prueba con todos los módulos y sin tarjeta.</p>
   </div>
 </section>
 
 <!-- PLANES -->
 <section class="plans">
-  <div class="container plans__grid">
-
+  <div class="container plans__grid plans__grid--5">
     <article class="plan">
-      <h2 class="plan__name">Peña</h2>
-      <p class="plan__who">Peñas de amigos y clubs pequeños de hasta 30 socios.</p>
+      <h2 class="plan__name">Free</h2>
+      <p class="plan__who">Para empezar sin coste. Clubs pequeños de hasta 25 socios.</p>
       <div class="plan__price">
-        <div class="plan__price-main"><span class="cur">€</span>—<span style="font-size:1rem;font-weight:400;color:var(--c-mute);"> /mes</span></div>
-        <div class="plan__price-sub">Facturado anualmente</div>
-        <span class="plan__price-note">Beta: gratis hasta 2026</span>
+        <div class="plan__price-main">0<span class="cur"> €</span><span class="plan__per">/mes</span></div>
+        <div class="plan__price-sub">Gratis siempre</div>
+        <span class="plan__price-note">Con publicidad</span>
       </div>
       <ul class="plan__list">
-        <li>Hasta 30 socios</li>
+        <li>Hasta 25 socios</li>
         <li>Material con QR y préstamos</li>
-        <li>Cuotas con enlace de pago</li>
-        <li>Tablón de avisos y chats</li>
         <li>Actividades con inscripción</li>
-        <li>Soporte por email</li>
+        <li>Tablón de avisos y chats</li>
+        <li>Hitos y niveles de socio</li>
       </ul>
-      <a href="/alta/?plan=pena" class="btn btn--outline plan__cta">Probar 30 días</a>
+      <a href="/alta/?plan=free" class="btn btn--outline plan__cta">Empezar gratis</a>
     </article>
-
+    <article class="plan">
+      <h2 class="plan__name">Pro 50</h2>
+      <p class="plan__who">Clubs de hasta 50 socios que quieren llevar toda la gestión.</p>
+      <div class="plan__price">
+        <div class="plan__price-main">15<span class="cur"> €</span><span class="plan__per">/mes</span></div>
+        <div class="plan__price-sub">o 150 €/año (2 meses gratis)</div>
+      </div>
+      <ul class="plan__list">
+        <li>Hasta 50 socios</li>
+        <li>Todo lo del plan Free</li>
+        <li>CRM de gestión desde el ordenador</li>
+        <li>Sin publicidad y con la imagen del club</li>
+        <li>Merchandising y Escuela</li>
+        <li>Contabilidad básica</li>
+        <li>Estadísticas</li>
+      </ul>
+      <a href="/alta/?plan=pro50" class="btn btn--outline plan__cta">Probar 30 días</a>
+    </article>
     <article class="plan plan--featured">
       <span class="plan__badge">Recomendado</span>
-      <h2 class="plan__name">Club</h2>
-      <p class="plan__who">Clubs establecidos de hasta 150 socios con junta activa.</p>
+      <h2 class="plan__name">Pro 100</h2>
+      <p class="plan__who">Clubs de hasta 100 socios con junta activa.</p>
       <div class="plan__price">
-        <div class="plan__price-main"><span class="cur">€</span>—<span style="font-size:1rem;font-weight:400;color:#B8BEC7;"> /mes</span></div>
-        <div class="plan__price-sub">Facturado anualmente</div>
-        <span class="plan__price-note">Beta: gratis hasta 2026</span>
+        <div class="plan__price-main">29<span class="cur"> €</span><span class="plan__per">/mes</span></div>
+        <div class="plan__price-sub">o 290 €/año (2 meses gratis)</div>
       </div>
       <ul class="plan__list">
-        <li>Hasta 150 socios</li>
-        <li>Todo lo del plan Peña</li>
-        <li>EPI con caducidad y alertas</li>
-        <li>Coche compartido y asistencia</li>
-        <li>Rankings y niveles de socio</li>
-        <li>Panel de tesorería avanzado</li>
-        <li>Exportes contables</li>
-        <li>Soporte prioritario</li>
+        <li>Hasta 100 socios</li>
+        <li>Todo lo del plan Pro 50</li>
+        <li>CRM de gestión desde el ordenador</li>
+        <li>Sin publicidad y con la imagen del club</li>
+        <li>Merchandising y Escuela</li>
+        <li>Contabilidad básica</li>
+        <li>Estadísticas</li>
       </ul>
-      <a href="/alta/?plan=club" class="btn btn--primary plan__cta">Probar 30 días</a>
+      <a href="/alta/?plan=pro100" class="btn btn--primary plan__cta">Probar 30 días</a>
     </article>
-
     <article class="plan">
-      <h2 class="plan__name">Federación</h2>
-      <p class="plan__who">Clubs grandes, federaciones y entidades multi-sección.</p>
+      <h2 class="plan__name">Pro 200</h2>
+      <p class="plan__who">Clubs grandes, de hasta 200 socios.</p>
       <div class="plan__price">
-        <div class="plan__price-main" style="font-size:1.75rem;">A convenir</div>
-        <div class="plan__price-sub">Según número de socios y módulos</div>
-        <span class="plan__price-note">Contacto personalizado</span>
+        <div class="plan__price-main">55<span class="cur"> €</span><span class="plan__per">/mes</span></div>
+        <div class="plan__price-sub">o 550 €/año (2 meses gratis)</div>
       </div>
       <ul class="plan__list">
-        <li>Socios ilimitados</li>
-        <li>Todo lo del plan Club</li>
-        <li>Multi-sección y subclubs</li>
-        <li>Marca blanca opcional</li>
-        <li>Integraciones a medida</li>
-        <li>Pasarela de pago personalizada</li>
-        <li>Onboarding guiado</li>
-        <li>Soporte dedicado</li>
+        <li>Hasta 200 socios</li>
+        <li>Todo lo del plan Pro 100</li>
+        <li>CRM de gestión desde el ordenador</li>
+        <li>Sin publicidad y con la imagen del club</li>
+        <li>Merchandising y Escuela</li>
+        <li>Contabilidad básica</li>
+        <li>Estadísticas</li>
       </ul>
-      <a href="/contacto/" class="btn btn--outline plan__cta">Hablamos</a>
+      <a href="/alta/?plan=pro200" class="btn btn--outline plan__cta">Probar 30 días</a>
     </article>
-
+    <article class="plan">
+      <h2 class="plan__name">Premium</h2>
+      <p class="plan__who">Socios sin límite y todos los módulos, también el cobro online.</p>
+      <div class="plan__price">
+        <div class="plan__price-main">75<span class="cur"> €</span><span class="plan__per">/mes</span></div>
+        <div class="plan__price-sub">o 750 €/año (2 meses gratis)</div>
+      </div>
+      <ul class="plan__list">
+        <li>Socios sin límite</li>
+        <li>Todo lo de los planes Pro</li>
+        <li>CRM de gestión desde el ordenador</li>
+        <li>Contabilidad completa</li>
+        <li>Pasarela de pago para cobrar online</li>
+      </ul>
+      <a href="/alta/?plan=premium" class="btn btn--outline plan__cta">Probar 30 días</a>
+    </article>
   </div>
 </section>
 
@@ -142,77 +221,133 @@
         <thead>
           <tr>
             <th>Funcionalidad</th>
-            <th>Peña</th>
-            <th>Club</th>
-            <th>Federación</th>
+            <th>Free</th>
+            <th>Pro 50</th>
+            <th>Pro 100</th>
+            <th>Pro 200</th>
+            <th>Premium</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th>Socios</th>
-            <td>Hasta 30</td>
-            <td class="highlight">Hasta 150</td>
-            <td>Ilimitados</td>
+            <td>Hasta 25</td>
+            <td>Hasta 50</td>
+            <td class="highlight">Hasta 100</td>
+            <td>Hasta 200</td>
+            <td>Sin límite</td>
           </tr>
           <tr>
-            <th>Material con QR</th>
-            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
-            <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
-            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <th>Pago mensual</th>
+            <td>0 €</td>
+            <td>15 €/mes</td>
+            <td class="highlight">29 €/mes</td>
+            <td>55 €/mes</td>
+            <td>75 €/mes</td>
           </tr>
           <tr>
-            <th>EPI con caducidad</th>
+            <th>Pago anual (2 meses gratis)</th>
             <td><span class="dash">—</span></td>
+            <td>150 €/año</td>
+            <td class="highlight">290 €/año</td>
+            <td>550 €/año</td>
+            <td>750 €/año</td>
+          </tr>
+          <tr>
+            <th>Material con QR y préstamos</th>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
           </tr>
           <tr>
-            <th>Cuotas con enlace de pago</th>
+            <th>Actividades con inscripción</th>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
           </tr>
           <tr>
-            <th>Coche compartido</th>
+            <th>Avisos y chats</th>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+          </tr>
+          <tr>
+            <th>Hitos y niveles de socio</th>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+          </tr>
+          <tr>
+            <th>CRM de gestión desde el ordenador</th>
             <td><span class="dash">—</span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
           </tr>
           <tr>
-            <th>Rankings y niveles</th>
+            <th>Sin publicidad</th>
             <td><span class="dash">—</span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
           </tr>
           <tr>
-            <th>Exportes contables</th>
+            <th>Personalización del club</th>
             <td><span class="dash">—</span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
           </tr>
           <tr>
-            <th>Multi-sección / subclubs</th>
+            <th>Merchandising</th>
+            <td><span class="dash">—</span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+          </tr>
+          <tr>
+            <th>Escuela</th>
+            <td><span class="dash">—</span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+          </tr>
+          <tr>
+            <th>Contabilidad</th>
+            <td><span class="dash">—</span></td>
+            <td>Básica</td>
+            <td class="highlight">Básica</td>
+            <td>Básica</td>
+            <td>Completa</td>
+          </tr>
+          <tr>
+            <th>Estadísticas</th>
+            <td><span class="dash">—</span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td class="highlight"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
+          </tr>
+          <tr>
+            <th>Pasarela de pago</th>
+            <td><span class="dash">—</span></td>
             <td><span class="dash">—</span></td>
             <td class="highlight"><span class="dash">—</span></td>
-            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
-          </tr>
-          <tr>
-            <th>Marca blanca</th>
             <td><span class="dash">—</span></td>
-            <td class="highlight"><span class="dash">—</span></td>
             <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
-          </tr>
-          <tr>
-            <th>Integraciones a medida</th>
-            <td><span class="dash">—</span></td>
-            <td class="highlight"><span class="dash">—</span></td>
-            <td><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></td>
-          </tr>
-          <tr>
-            <th>Soporte</th>
-            <td>Email</td>
-            <td class="highlight">Prioritario</td>
-            <td>Dedicado</td>
           </tr>
         </tbody>
       </table>
@@ -229,19 +364,19 @@
     <div class="faq__list">
       <details class="faq__item" open>
         <summary class="faq__q">¿Puedo probar antes de pagar?<span></span></summary>
-        <p class="faq__a">Sí. Cualquier plan arranca con 30 días gratis, sin tarjeta y sin letra pequeña. Durante la beta de lanzamiento no te cobramos nada, y cuando los precios entren en vigor te avisaremos con antelación suficiente para decidir.</p>
+        <p class="faq__a">Sí. Todos los clubs empiezan con 30 días de prueba con todos los módulos activados y sin tarjeta. Si al acabar la prueba no habéis elegido plan, el club pasa al plan Free y no perdéis nada.</p>
       </details>
       <details class="faq__item">
         <summary class="faq__q">¿Qué pasa si crecemos de plan?<span></span></summary>
-        <p class="faq__a">Cambias de plan desde los ajustes del club. No hay migración ni reconfiguración: los datos siguen ahí tal cual, se activan las funciones del plan nuevo y la factura se prorratea al día.</p>
+        <p class="faq__a">Pedís el cambio desde la app, en Ajustes → Suscripción. En cuanto recibimos el pago activamos el plan nuevo: los datos siguen ahí tal cual y se encienden los módulos que incluye.</p>
       </details>
       <details class="faq__item">
-        <summary class="faq__q">¿Hay permanencia?<span></span></summary>
-        <p class="faq__a">Ninguna. Facturamos mes a mes o año a año según prefieras, y cancelas cuando quieras desde el panel. Si cancelas, mantenemos tus datos 30 días por si cambias de opinión y luego los eliminamos.</p>
+        <summary class="faq__q">¿Mensual o anual?<span></span></summary>
+        <p class="faq__a">Lo elegís al pedir el plan. Con el pago anual pagáis 10 meses y tenéis 12: dos meses gratis.</p>
       </details>
       <details class="faq__item">
         <summary class="faq__q">¿Cómo se paga?<span></span></summary>
-        <p class="faq__a">Tarjeta o domiciliación SEPA para clubs europeos. Para el plan Federación también admitimos transferencia bancaria con factura.</p>
+        <p class="faq__a">Por transferencia bancaria. Al pedir el plan desde la app os enseñamos la cuenta y el importe, y lo activamos en cuanto llega el pago.</p>
       </details>
       <details class="faq__item">
         <summary class="faq__q">¿Los socios tienen que pagar algo?<span></span></summary>
@@ -260,7 +395,10 @@
 <section class="footer-cta">
   <div class="container footer-cta__row">
     <h2 class="footer-cta__title">¿Lo vemos en tu <em>club</em>?</h2>
-    <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+    <div class="footer-cta__actions">
+      <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+    </div>
   </div>
 </section>
 
@@ -269,36 +407,65 @@
   <div class="container site-footer__grid">
     <div class="site-footer__brand">
       <a href="/" class="nav__logo site-footer__logo" aria-label="we'r club, ir al inicio"></a>
-      <p>La app de tu club: socios, material, actividades y avisos en un solo sitio.</p>
+      <p>La app de tu club de montaña: socios, material, salidas y avisos en un solo sitio.</p>
+      <div class="site-footer__ctas">
+        <a href="/alta/" class="btn btn--primary">Prueba gratis 30 días</a>
+        <a href="/contacto/?motivo=demo" class="btn btn--ghost">Pide una demo</a>
+      </div>
+      <div class="store-badges" aria-label="Disponible en iOS y Android">
+        <span class="store-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.73c-.02-2.33 1.9-3.45 1.99-3.5-1.09-1.59-2.78-1.8-3.38-1.83-1.43-.15-2.8.85-3.53.85-.74 0-1.85-.83-3.05-.8-1.56.02-3.01.91-3.81 2.31-1.64 2.84-.42 7.03 1.17 9.33.78 1.13 1.7 2.39 2.91 2.35 1.17-.05 1.61-.75 3.02-.75 1.41 0 1.81.75 3.04.73 1.26-.02 2.05-1.14 2.81-2.28.89-1.3 1.25-2.57 1.27-2.63-.03-.01-2.43-.93-2.45-3.69zM14.05 5.88c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.39-.6.69-1.12 1.79-.98 2.85 1.04.08 2.1-.53 2.74-1.3z"/></svg><span class="store-badge__text"><small>Disponible en</small><b>iOS</b></span></span>
+        <span class="store-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.87 3.22A11.4 11.4 0 0 0 12 8.12c-1.79 0-3.47.38-4.91 1.02L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48C3.3 11.15 1.2 14.25 1 17.88h22c-.2-3.63-2.3-6.73-5.4-8.4zM7 15.25a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg><span class="store-badge__text"><small>Disponible en</small><b>Android</b></span></span>
+      </div>
     </div>
-    <nav class="site-footer__col" aria-label="Producto">
-      <p class="site-footer__title">Producto</p>
+    <nav class="site-footer__col" aria-label="Para el socio">
+      <p class="site-footer__title">Para el socio</p>
       <ul>
-        <li><a href="/producto/#socios">Socios</a></li>
-        <li><a href="/producto/#material">Material</a></li>
-        <li><a href="/producto/#actividades">Actividades</a></li>
-        <li><a href="/producto/#comunidad">Comunidad</a></li>
-        <li><a href="/producto/#merchandising">Merchandising</a></li>
-        <li><a href="/producto/#escuela">Escuela</a></li>
+        <li><a href="/socio/#avisos">Avisos y notificaciones</a></li>
+        <li><a href="/socio/#material">Alquiler de material</a></li>
+        <li><a href="/socio/#actividades">Inscripción a actividades</a></li>
+        <li><a href="/socio/#carnet">Carnet de socio</a></li>
+        <li><a href="/socio/#recibos">Mis recibos</a></li>
+        <li><a href="/socio/">Ver todo</a></li>
       </ul>
     </nav>
-    <nav class="site-footer__col" aria-label="Clubs">
-      <p class="site-footer__title">Clubs</p>
+    <nav class="site-footer__col" aria-label="Gestión del día a día">
+      <p class="site-footer__title">Día a día</p>
       <ul>
-        <li><a href="/para-clubs/">Para clubs</a></li>
+        <li><a href="/dia-a-dia/#material">Responsable de material</a></li>
+        <li><a href="/dia-a-dia/#salidas">Encargado de actividades</a></li>
+        <li><a href="/dia-a-dia/#merchandising">Responsable de merchandising</a></li>
+        <li><a href="/dia-a-dia/#socios">Encargado de socios</a></li>
+        <li><a href="/dia-a-dia/#escuela">Responsable de la Escuela</a></li>
+        <li><a href="/dia-a-dia/#junta">Junta</a></li>
+        <li><a href="/dia-a-dia/#tesoreria">Tesorería</a></li>
+        <li><a href="/dia-a-dia/#administrador">Panel de administrador</a></li>
+        <li><a href="/dia-a-dia/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="Para el club">
+      <p class="site-footer__title">Para el club</p>
+      <ul>
+        <li><a href="/club/#contabilidad">CRM de contabilidad</a></li>
+        <li><a href="/club/#areas">Gestión de áreas</a></li>
+        <li><a href="/club/#comunicacion">Comunicación y carpeta</a></li>
+        <li><a href="/club/#configuracion">Configuración del club</a></li>
+        <li><a href="/club/">Ver todo</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col" aria-label="we'r club">
+      <p class="site-footer__title">we'r club</p>
+      <ul>
         <li><a href="/precios/">Precios</a></li>
         <li><a href="/alta/">Crear un club</a></li>
         <li><a href="/entrar/">Entrar</a></li>
-      </ul>
-    </nav>
-    <nav class="site-footer__col" aria-label="Ayuda y legal">
-      <p class="site-footer__title">Ayuda</p>
-      <ul>
         <li><a href="/contacto/">Contacto</a></li>
-        <li><a href="/legal/privacidad/">Privacidad</a></li>
-        <li><a href="/legal/condiciones/">Condiciones</a></li>
       </ul>
     </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <span>© 2026 we'r club</span>
+    <a href="/legal/privacidad/">Privacidad</a>
+    <a href="/legal/condiciones/">Condiciones</a>
   </div>
 </footer>
 <script src="/js/nav.js" defer></script>

@@ -9,7 +9,7 @@
 //   {
 //     club: { name, type, size, city },
 //     user: { name, role, email, phone },
-//     plan: "pena" | "club" | "federacion",
+//     plan: "free" | "pro50" | "pro100" | "pro200" | "premium",
 //     accepted_terms_at: ISO string
 //   }
 //
@@ -24,9 +24,9 @@ const btn       = form.querySelector('button[type="submit"]');
 const errorBox  = document.getElementById('alta-error');
 const successBox = document.getElementById('alta-success');
 
-// Preselecciona el plan si venimos de /precios?plan=club
+// Preselecciona el plan si venimos de /precios?plan=pro100
 const planParam = new URLSearchParams(location.search).get('plan');
-if (planParam && ['pena', 'club', 'federacion'].includes(planParam)) {
+if (planParam && ['free', 'pro50', 'pro100', 'pro200', 'premium'].includes(planParam)) {
   const sel = document.getElementById('f-plan');
   if (sel) sel.value = planParam;
 }
