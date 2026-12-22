@@ -449,12 +449,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   align-items: center;
   justify-content: center;
   color: #fff;
+  background: var(--mod);
 }
 .module__icon svg { width: 24px; height: 24px; }
-.module__icon--orange { background: var(--c-orange); }
-.module__icon--teal   { background: var(--c-teal); }
-.module__icon--ink    { background: var(--c-ink); }
-.module__icon--cobalt { background: var(--c-cobalt); }
 .module__title { margin: var(--s-2) 0 0; font-size: 1.25rem; font-weight: var(--fw-bold); letter-spacing: -0.01em; }
 .module__body { margin: 0; color: var(--c-mute); }
 
@@ -521,8 +518,8 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   width: 40px;
   height: 40px;
   border-radius: var(--r-pill);
-  background: var(--c-surface-2);
-  color: var(--c-ink);
+  background: var(--mod);
+  color: #fff;
   font-weight: var(--fw-black);
   display: inline-flex;
   align-items: center;
@@ -647,6 +644,14 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   text-decoration: none;
 }
 
+/* Color de cada módulo: azul y naranja, alternos. Lo heredan el título,
+   los tics y los iconos. Al añadir o mover un módulo hay que seguir la
+   alternancia: el primero de cada página es azul. */
+:root { --mod: var(--c-teal); }
+.mod--blue { --mod: var(--c-teal); }
+.mod--orange { --mod: var(--c-orange); }
+.steps__title em, .price-teaser__title em, .cmp__title em, .faq__title em, .module__title em { color: var(--mod); font-style: normal; }
+
 /* Feature long-form sections */
 .feat {
   padding: var(--s-9) 0;
@@ -670,13 +675,8 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   text-transform: uppercase;
   margin-bottom: var(--s-4);
 }
-.feat--orange .feat__eyebrow { color: var(--c-orange); }
-.feat--teal   .feat__eyebrow { color: var(--c-teal); }
-.feat--ink    .feat__eyebrow { color: var(--c-ink); }
-.feat--cobalt .feat__eyebrow { color: var(--c-action); }
-.feat .feat__eyebrow--blue { color: var(--c-action); }
-.feat .feat__eyebrow--orange { color: var(--c-orange); }
-.feat__title em { color: var(--c-orange); font-style: normal; }
+.feat__eyebrow { color: var(--mod); }
+.feat__title em { color: var(--mod); font-style: normal; }
 
 .feat__title {
   font-size: var(--fs-h1);
@@ -711,18 +711,12 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   height: 20px;
   margin-top: 3px;
   border-radius: 50%;
-  background-color: var(--c-ink);
+  background-color: var(--mod);
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l5 5L20 7'/></svg>");
   background-size: 12px;
   background-repeat: no-repeat;
   background-position: center;
 }
-.feat--orange .feat__list li::before { background-color: var(--c-orange); }
-.feat--teal   .feat__list li::before { background-color: var(--c-teal); }
-.feat--ink    .feat__list li::before { background-color: var(--c-ink); }
-.feat--cobalt .feat__list li::before { background-color: var(--c-action); }
-.feat .feat__list--blue li::before { background-color: var(--c-action); }
-.feat .feat__list--orange li::before { background-color: var(--c-orange); }
 
 /* Visual: app shot (replica of real app screens) */
 .appshot {
@@ -1105,7 +1099,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   font-weight: var(--fw-bold);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--c-teal);
+  color: var(--mod);
   margin-bottom: var(--s-3);
 }
 .p4c-section__title {
@@ -1114,7 +1108,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   letter-spacing: -0.02em;
   margin: 0 0 var(--s-3);
 }
-.p4c-section__title em { color: var(--c-orange); font-style: normal; }
+.p4c-section__title em { color: var(--mod); font-style: normal; }
 .p4c-section__lead {
   color: var(--c-mute);
   font-size: 1.0625rem;
@@ -1271,7 +1265,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   margin: 0;
 }
 .compare__col--after .compare__title em {
-  color: var(--c-orange);
+  color: var(--mod);
   font-style: normal;
 }
 .compare__list {
@@ -1301,7 +1295,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .compare__col--after .compare__list li::before {
   content: "";
   width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px;
-  border-radius: 50%; background: var(--c-orange);
+  border-radius: 50%; background: var(--mod);
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l5 5L20 7'/></svg>");
   background-size: 12px;
   background-repeat: no-repeat;
@@ -1311,7 +1305,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   align-self: center;
   width: 48px; height: 48px;
   border-radius: 50%;
-  background: var(--c-orange);
+  background: var(--mod);
   color: #fff;
   display: inline-flex;
   align-items: center;
@@ -1449,7 +1443,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   height: 18px;
   margin-top: 2px;
   border-radius: 50%;
-  background-color: var(--c-orange);
+  background-color: var(--mod);
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l5 5L20 7'/></svg>");
   background-size: 10px;
   background-repeat: no-repeat;
@@ -1547,7 +1541,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   display: inline-flex;
   width: 20px; height: 20px;
   border-radius: 50%;
-  background: var(--c-orange);
+  background: var(--mod);
   color: #fff;
   align-items: center;
   justify-content: center;
@@ -2287,13 +2281,13 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .hero__note { margin: var(--s-4) 0 0; font-size: var(--fs-small); color: var(--c-mute); }
 
 /* ---------- Tarjetas de funcionalidad ---------- */
-.module__more { margin-top: auto; padding-top: var(--s-2); font-weight: var(--fw-semi); color: var(--c-teal); }
+.module__more { margin-top: auto; padding-top: var(--s-2); font-weight: var(--fw-semi); color: var(--mod); }
 /* Una tarjeta puede ser el destino de un enlace del menú (/socio/#carpeta) */
 .module[id] { scroll-margin-top: calc(var(--nav-h) + 72px); }
 .module:target { border-color: var(--c-orange); box-shadow: 0 0 0 3px rgba(243, 146, 0, 0.18); }
 .module__list { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-small); color: var(--c-ink-soft); }
 .module__list li { display: flex; gap: var(--s-2); }
-.module__list li::before { content: "·"; color: var(--c-orange); font-weight: var(--fw-black); }
+.module__list li::before { content: "·"; color: var(--mod); font-weight: var(--fw-black); }
 .extras { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); }
 .section-cta { text-align: center; margin-top: var(--s-6); }
 
@@ -2509,8 +2503,8 @@ section.field .p4c-section__lead { color: #B8BEC7; }
   background: #fff; color: var(--c-ink); border: 1px solid rgba(0,0,0,.12);
   transition: background .2s, color .2s, border-color .2s;
 }
-.areas__tab:hover { border-color: var(--c-teal); }
-.areas__tab[aria-selected="true"] { background: var(--c-teal); color: #fff; border-color: var(--c-teal); }
+.areas__tab:hover { border-color: var(--mod); }
+.areas__tab[aria-selected="true"] { background: var(--mod); color: #fff; border-color: var(--mod); }
 .areas__tab:focus-visible, .areas__arrow:focus-visible { outline: 3px solid var(--c-orange); outline-offset: 2px; }
 .areas__grid { align-items: center; grid-template-columns: 1.2fr .8fr; }
 .areas__visual { order: 1; }
@@ -2520,7 +2514,7 @@ section.field .p4c-section__lead { color: #B8BEC7; }
 .areas--flip .areas__visual { order: 2; }
 .areas--flip .areas__texts { order: 1; }
 .areas__title { font-size: 1.5rem; line-height: 1.2; font-weight: var(--fw-bold); margin: 0 0 var(--s-3); }
-.areas__title em { color: var(--c-orange); font-style: normal; }
+.areas__title em { color: var(--mod); font-style: normal; }
 .areas__panel { animation: areas-in .35s ease; }
 @keyframes areas-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .areas__shot { overflow: hidden; }
@@ -2532,10 +2526,10 @@ section.field .p4c-section__lead { color: #B8BEC7; }
   width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
   background: #fff; color: var(--c-ink); border: 1px solid rgba(0,0,0,.12);
 }
-.areas__arrow:hover { border-color: var(--c-teal); color: var(--c-teal); }
+.areas__arrow:hover { border-color: var(--mod); color: var(--mod); }
 .areas__dots { display: flex; gap: 8px; }
 .areas__dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(0,0,0,.18); transition: width .25s, background .25s; }
-.areas__dot.is-on { width: 22px; border-radius: 4px; background: var(--c-teal); }
+.areas__dot.is-on { width: 22px; border-radius: 4px; background: var(--mod); }
 @media (max-width: 920px) {
   .areas__grid { grid-template-columns: 1fr; }
   .areas__visual { order: 1; }
