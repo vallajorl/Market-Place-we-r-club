@@ -644,13 +644,14 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   text-decoration: none;
 }
 
-/* Color de cada módulo: azul y naranja, alternos. Lo heredan el título,
-   los tics y los iconos. Al añadir o mover un módulo hay que seguir la
-   alternancia: el primero de cada página es azul. */
+/* Color de cada módulo: azul y naranja, alternos. Lo heredan el rótulo,
+   los tics y los iconos. El resaltado del título va siempre en naranja.
+   Al añadir o mover un módulo hay que seguir la alternancia: el primero
+   de cada página es azul. */
 :root { --mod: var(--c-teal); }
 .mod--blue { --mod: var(--c-teal); }
 .mod--orange { --mod: var(--c-orange); }
-.steps__title em, .price-teaser__title em, .cmp__title em, .faq__title em, .module__title em { color: var(--mod); font-style: normal; }
+.steps__title em, .price-teaser__title em, .cmp__title em, .faq__title em, .module__title em { color: var(--c-orange); font-style: normal; }
 
 /* Feature long-form sections */
 .feat {
@@ -676,7 +677,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   margin-bottom: var(--s-4);
 }
 .feat__eyebrow { color: var(--mod); }
-.feat__title em { color: var(--mod); font-style: normal; }
+.feat__title em { color: var(--c-orange); font-style: normal; }
 
 .feat__title {
   font-size: var(--fs-h1);
@@ -1108,7 +1109,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   letter-spacing: -0.02em;
   margin: 0 0 var(--s-3);
 }
-.p4c-section__title em { color: var(--mod); font-style: normal; }
+.p4c-section__title em { color: var(--c-orange); font-style: normal; }
 .p4c-section__lead {
   color: var(--c-mute);
   font-size: 1.0625rem;
@@ -1265,7 +1266,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   margin: 0;
 }
 .compare__col--after .compare__title em {
-  color: var(--mod);
+  color: var(--c-orange);
   font-style: normal;
 }
 .compare__list {
@@ -2514,7 +2515,7 @@ section.field .p4c-section__lead { color: #B8BEC7; }
 .areas--flip .areas__visual { order: 2; }
 .areas--flip .areas__texts { order: 1; }
 .areas__title { font-size: 1.5rem; line-height: 1.2; font-weight: var(--fw-bold); margin: 0 0 var(--s-3); }
-.areas__title em { color: var(--mod); font-style: normal; }
+.areas__title em { color: var(--c-orange); font-style: normal; }
 .areas__panel { animation: areas-in .35s ease; }
 @keyframes areas-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .areas__shot { overflow: hidden; }
